@@ -1362,3 +1362,5 @@ lxdns.com
 trpcdn.net
 1sapp.com
 beacons.gvt2.com
+gvt2.com
+static.microsoft

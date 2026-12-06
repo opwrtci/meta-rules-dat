@@ -410,7 +410,6 @@ grok.com
 gstatic.com
 gum.criteo.com
 gvt1.com
-gvt2.com
 gz1.googleusercontent.com
 h2.shared.global.fastly.net
 haproxy-high-qps.delivery-1.us-west1.eqtv.io
@@ -2167,3 +2166,6 @@ lightspark.com
 chainstack.com
 zetascan.com
 kryptonim.com
+delivrfy.cloud
+kali.org
+edgesuite.net
