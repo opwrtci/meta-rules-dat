@@ -1356,3 +1356,4 @@ trpcdn.net
 beacons.gvt2.com
 gvt2.com
 static.microsoft
+skytigris.cn
