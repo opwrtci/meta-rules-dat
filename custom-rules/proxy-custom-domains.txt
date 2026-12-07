@@ -1,8 +1,3 @@
-120-223-160-25-adf684dc.bvmlt.top
-120-223-160-26-ad829513.bvmlt.top
-120-223-160-27-ad65e545.bvmlt.top
-120-223-160-88-ad507dce.bvmlt.top
-120-223-160-92-ad3713b6.bvmlt.top
 12285f4212607ce74571a46fc739ebf6.safeframe.googlesyndication.com
 1314883.xyz
 156a0f73110e1837c868feec5c2cfecf.safeframe.googlesyndication.com
@@ -13,8 +8,6 @@
 33across.com
 360playvid.com
 41tti0auoro0kbeq7o5i5cim623i8t0knms2pji0asics822ru1brke.wuchucloud.net
-4iuiilauoro0kbeq7o5i5cim623i8t0knms2pji0asics822ru0oghu.smogflycloud.com
-4iup6mauoro0kbeq7o5i5cim623i8t0knms2pji0asics822ru0i33u.smogflycloud.com
 51papaya-api.b-cdn.net
 51papaya.com
 5242271c448e75a34d578edd50ae8b00.r2.cloudflarestorage.com
@@ -76,7 +69,6 @@ aiduanju.one
 akadns.net
 akaere.online
 akamaiedge.net
-aks-prod-eastus.access-point.cloudmessaging.edge.microsoft.com
 aliyuncsslbintl.com
 alt1-mtalk.google.com
 alt1.mobile-gtalk.l.google.com
@@ -137,11 +129,6 @@ bad.news
 bahamut.com.tw
 bb.lijit.com
 bcp.crwdcntrl.net
-beacons-handoff.gcp.gvt2.com
-beacons.gcp.gvt2.com
-beacons2.gvt2.com
-beacons3.gvt2.com
-beacons5.gvt2.com
 bfp.global.dual.dotomi.weighted.com.akadns.net
 bh.contextweb.com
 bibo.api.swiftkey.com
@@ -233,7 +220,6 @@ d1402xccwihzsp.cloudfront.net
 d1t57sclar96qg.cloudfront.net
 d23sp3kzv1t6m5.cloudfront.net
 d3o9wwl7gebwai.cloudfront.net
-d4bcfee451307e7c-62ff5149f950160b.jomoxc.com
 dagawk.com
 dbfb0e2001a4e5ca645e36f377d29a96.safeframe.googlesyndication.com
 dclk-match.dotomi.com
@@ -319,10 +305,6 @@ dyna.wikimedia.org
 dynamic.x.com.cdn.cloudflare.net
 e-0014.e-msedge.net
 e2840.dsca.akamaiedge.net
-e2c12.gcp.gvt2.com
-e2c38.gcp.gvt2.com
-e2c66.gcp.gvt2.com
-e2c9.gcp.gvt2.com
 e301cf7f769938ed2ccca24f2f65ee31.safeframe.googlesyndication.com
 e3a118b246a4454b5a659a97dd00b972.safeframe.googlesyndication.com
 e673.dsce9.akamaiedge.net
@@ -334,7 +316,6 @@ edge-bcp-lb-stack-bcp-lb-1951528953.us-east-1.elb.amazonaws.com
 edge-cloudmessaging-access-point-aks-prod-eus.eastus.cloudapp.azure.com
 edge-metaclaw-http.c10r.facebook.com
 edge-mobile-static.azureedge.net
-edge.microsoft.com
 edgedl.me.gvt1.com
 ehczece80.rcjgrh3wjq.cc
 eiscprts.com
@@ -357,8 +338,6 @@ facebook.com
 fad14501d478243360eebb113c875d90.safeframe.googlesyndication.com
 fastly.net
 fbcdn.net
-fbi3vu2uoro0kbeq7o5i5cim623i8t0knms2pji0asics822ru19hp6.smogflycloud.com
-fbnv8dauoro0kbeq7o5i5cim623i8t0knms2pji0asics822ru0j9i6.smogflycloud.com
 februaent.com
 filters.adtidy.org
 firebase-settings.crashlytics.com
@@ -404,7 +383,6 @@ googlehosted.l.googleusercontent.com
 googletagservices.com
 googleusercontent.com
 graph.facebook.com
-graph.microsoft.com
 greentrafsa.com
 grok.com
 gstatic.com
@@ -418,7 +396,6 @@ health-a10b.mypikpak.com
 history.google.com
 history.l.google.com
 hk-cdn.youngle.tech
-hk.chinamobile.com
 home7788.xyz
 hs100.top
 https-api-hk.bigolive.tv
@@ -539,7 +516,6 @@ mypikpak.com
 n.clarity.ms
 na-ice.360yield.com
 namebrain.org
-nav-edge.smartscreen.microsoft.com
 nelvoroq.com
 nerdbot.com
 nervousstroke.com
@@ -608,7 +584,6 @@ pro-market.net
 proactivebackend-pa.googleapis.com
 prod-agic-eu2-3.eastus2.cloudapp.azure.com
 prod-lt-playstoregatewayadapter-pa.googleapis.com
-prod.rewardsplatform.microsoft.com
 pubads.g.doubleclick.net
 pubmatic.com
 pubmnet.com
@@ -762,7 +737,6 @@ sdk.split.io
 searchnotifications-pa.googleapis.com
 securepubads.g.doubleclick.net
 securitydomain-pa.googleapis.com
-self.events.data.microsoft.com
 serverbid.com
 sexyai.ai
 sg-thumbnail-drive.mypikpak.com
@@ -873,7 +847,6 @@ taboola.com
 tags.crwdcntrl.net
 tapad.com
 tapi.pureapk.com
-taqc3iquoro0kbeq7o5i5cim623i8t0knms2pji0asics822ru0j46m.smogflycloud.com
 tarqivo.com
 technoratimedia.com
 telegram.org
@@ -2169,3 +2142,8 @@ kryptonim.com
 delivrfy.cloud
 kali.org
 edgesuite.net
+xn--ngstr-lra8j.com
+googleapis.cn
+google.cn
+www.google.cn
+skytigris.cn

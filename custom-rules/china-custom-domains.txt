@@ -294,7 +294,6 @@ dcloudstc.com
 delivery.elemecdn.com.w.alikunlun.com
 denshkcp37uziwzioov3upekdtvtnhit.yundunwaf5.com
 dev.coc.10086.cn
-developers.google.cn
 devreaf.icbc.com.cn
 dianping.com
 dig-edge-perf.byte008.com
@@ -374,7 +373,6 @@ glb4.com
 googleadsserving.cn
 gslb-cn.cdo.heytapmobi.com
 gtimg.com
-gtracenep.admaster.cc
 guangguang.cloudvideocdn.taobao.com.w.cdngslb.com
 gw.alicdn.com.danuoyi.tbcache.com
 gw.alipayobjects.com.danuoyi.tbcache.com
@@ -824,7 +822,6 @@ sd.cname3.getui.com
 sdkconfig.igtm.tlivesdk.com
 sdss.boc.cn
 seeds-sina.xycdn.com.gslb.kuiniuca.com
-services.googleapis.cn
 servicewechat.com
 servicewechat.sched.vodtylego-dk.tdnsvod1.cn
 sgcc.com.cn
@@ -842,7 +839,6 @@ sinaedge.com
 sinajs.cn
 sipnj05.xnq.r.10086.cn
 sis-ipv6.jpush.cn
-skytigris.cn
 skytigris.com
 skywalking-fe-http.jk.cn
 slb-p2p.vcloud.ks-live.com
@@ -998,8 +994,6 @@ www.a.shifen.com
 www.bing.com
 www.ccb.com
 www.chinamobile.com
-www.google.cn
-www.googleapis.cn
 www.gstatic.cn
 www.icbc.com.cn.wscdns.com
 www.mrds66.com
@@ -1219,7 +1213,6 @@ danjuanfunds.com
 fengkongcloud.com
 glsc.com.cn
 gjzq.com.cn
-xn--ngstr-lra8j.com
 haoxiny.com
 thepaper.cn
 galsanggame.com
@@ -1292,7 +1285,6 @@ jomoxc.com
 cdnudns.com
 mhgui.com
 manhuagui.com
-googleapis.cn
 gstatic.cn
 rainyun.com
 tencent.cn
