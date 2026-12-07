@@ -23,7 +23,6 @@
 2489573a.qtaeixd.com
 253.com
 262uxnli.sched.d2.tdnsdp1.cn
-266528.xyz
 3.cn
 301yjo64.sched.sma-dk.tdnsstic1.cn
 360.cn
@@ -159,9 +158,7 @@ baishangeek.cn
 baisiweiting.com
 bankcomm.cn
 bankcomm.com
-bankofjiangsu.com
 batch08.sched.sma-dk.tdnsstic1.cn
-bawjxt.net
 bbvhvqhkjhbvu.jspcdn.cn
 bc50986bba06ee34b0d67dd386794b6ae795b4d562943a0e.dlied1.cdntips.net
 bcelivepdd.jomodns.com
@@ -175,7 +172,6 @@ bili.coldv6.c.cdnhwc2.com
 biliapi.com
 bilicdn1.com
 bilivideo.com
-bing123.com
 biyingniao.com
 bj-tencentclb.com
 bjfsuejnvpeyhgxblmnfspcyaa7faprp.yundunwaf1.com
@@ -252,7 +248,6 @@ cdollar.cn
 ce3e75d5.jpush.cn
 cebbank.com
 ceyer3ugzr5binfmsjrqq9agzbatomwl.yundunwaf1.com
-china.bing123.com
 chinatax.gov.cn
 chuxing-web-v6.hl.vip.meituan.com
 cip.cc
@@ -294,7 +289,6 @@ cnloc.map.n.shifen.com
 cnzz.com
 coloros.com
 comfylink.com
-company-target.com
 config.cmpassport.com
 config.jpush.cn
 config1.cmpassport.com
@@ -302,7 +296,6 @@ conn-service-cn-04.allawntech.com.ctdns.cn
 conn-service-cn-05.allawntech.com.ctdns.cn
 connector7.push-gw.pingan.com.cn
 connector8.push-gw.pingan.com.cn
-coosync.com
 core.api.mijia.tech
 creditcard.bankcomm.com.ctacdn.cn
 creditcardapp.bankcomm.cn
@@ -408,7 +401,6 @@ eim-gimap-pab-client.pingan.com
 einfo.icbc.com.cn
 eiop.icbc.com.cn.wscdns.com
 elis-smp-ubas-new.lifeapp.pingan.com.cn
-emsign.com
 enacdn.net
 epass.icbc.com.cn
 error.taobao.com.danuoyi.tbcache.com
@@ -442,7 +434,6 @@ fourier-videoclip-cn.allawntech.com
 fr0528.art
 framework.cdn-go.cn.sched.legopic2-dk.tdnsv6.com
 fraudmetrix.cn
-ftfast.com
 ftnj02.xnq.r.10086.cn
 ftqznoj8g3ip6nz57efemfmp2jtmzaql.yundunwaf4.com
 futunn.com
@@ -452,7 +443,6 @@ g1nhoqxcyibgn6rmtecnvktbavzpb5vv.yundunwaf4.com
 galsanggame.com
 game9012.com
 gateway.fengjinketang.com
-gcbt.net
 gccdn.net
 gdtimg.com
 geetest.com
@@ -514,7 +504,6 @@ heytapmobi.com
 hhwenjian.com
 hit.icbc.com.cn
 hivy4r7j.dayugslb.com
-hkhl.hk
 hl95001.com
 hls10000.com
 hnlb.115.com
@@ -763,7 +752,6 @@ mdn.alipay.com.danuoyi.tbcache.com
 mdn.alipayobjects.com.danuoyi.tbcache.com
 mdn.mybank.cn.w.cdngslb.com
 mdp-appconf-cn.heytapdownload.com.ctdns.cn
-media.lizdj010.com
 meishi-web-v6.hl.vip.meituan.com
 meituan.com
 meituan.net
@@ -777,7 +765,6 @@ mgmcdn.citicbank.com.wscvip.cn
 mgnacg.com
 mgslb.com
 mgt9r0bufdp3skrxgx4wiyygreauyiyx.yundunwaf2.com
-mhgui.com
 mi-fds.com
 miaozhen.com
 microfun.cn
@@ -1170,7 +1157,6 @@ v.icbc.com.cn.wscdns.com
 v7410.cc
 v95-hzyy-thr-daily-colda.douyinvod.com.cloudjscdn.cn
 v95-zjjx2tc-chd.douyinvod.com.ctlcdn.cn
-vbkr.com
 vc-brain-lf.ndcpp.com
 vc-brain-v6-hl.ndcpp.com
 vc-brain-v6-lq.ndcpp.com
@@ -1249,13 +1235,11 @@ wuchuyun.com
 wuzhoupai.com
 wvcfg.alicdn.com.danuoyi.tbcache.com
 ww1.sinaimg.cn.w.alikunlun.com
-www.82bt.com
 www.a.shifen.com
 www.bing.com
 www.ccb.com
 www.chinamobile.com
 www.icbc.com.cn.wscdns.com
-www.mrds66.com
 www.taobao.com.danuoyi.tbcache.com
 www.temu.com
 www.tencent.com.eo.dnse5.com
@@ -1321,15 +1305,6 @@ zhiling2026.com
 zhisanzhao.com
 zhugeio.com
 zj8vze90konwn4phshkkgim964m4qpnl.yundunwaf5.com
-zlibrary3.ru
-zlibrary7.ru
-zlibrarya.ru
-zlibraryf.ru
-zlibrarym.ru
-zlibraryp.ru
-zlibrarys.ru
-zlibraryu.ru
-zlibraryw.ru
 zmwmasme17cahdzdfnhghiyuyfy8rayf.yundunwaf4.com
 zpinddvod.v.bsgslb.cn
 zpwzsts.lkkwip.cn.gccdn.net

@@ -112,6 +112,7 @@
 20090910.xyz
 226272.xyz
 2381280.xyz
+266528.xyz
 2lib.me
 2mdn.net
 2trk.info
@@ -348,6 +349,7 @@ bahamut.com.tw
 baimaodm.com
 balabat.com
 bance.jp
+bankofjiangsu.com
 baoyu.io
 bb.lijit.com
 bcp.crwdcntrl.net
@@ -368,6 +370,7 @@ bidtheatre.com
 bigabidserv.com
 binance.com
 binance.info
+bing123.com
 bit.ly
 blazingcdn.com
 blazingcdn.net
@@ -484,6 +487,7 @@ coconts.com
 coinbase.com
 colossusssp.com
 commie101.ru
+company-target.com
 compasonline.com
 compass-fit.jp
 confiant-integrations.net
@@ -498,6 +502,7 @@ contextweb.com
 convertio.co
 convertio.me
 cookielaw.org
+coosync.com
 copilot.microsoft.com
 copper6.com
 cosmic-eastus2-ns-00d36985e57d.trafficmanager.net
@@ -663,6 +668,7 @@ ehczece80.rcjgrh3wjq.cc
 eiscprts.com
 eizzih.com
 element.io
+emsign.com
 en.wikipedia.org
 encrypted-tbn0.gstatic.com
 encrypted-tbn1.gstatic.com
@@ -733,6 +739,7 @@ frenchbooks.sk
 freshmarketer.com
 fsf.org
 fsm.global
+ftfast.com
 fuckfbi.ru
 fucv65.xyz
 fugg65.xyz
@@ -745,6 +752,7 @@ galgame.dev
 gameswhitelisted.googleapis.com
 gamoshi.io
 gasipedibexide.com
+gcbt.net
 gcorelabs.com
 gdstudio.xyz
 geller-pa.googleapis.com
@@ -853,6 +861,7 @@ hk01.com
 hkez.com
 hkgolden.com
 hkgolden.media
+hkhl.hk
 hnc101.online
 hnc101.ru
 holahupa.com
@@ -1067,6 +1076,7 @@ mayzaent.com
 mc.yandex.ru
 mdav1.net
 media-amazon.com
+media.lizdj010.com
 media.net
 media6degrees.com
 mediago.io
@@ -1085,6 +1095,7 @@ mezha.net
 mgaru.dev
 mgid.com
 mgjgxlzbqaf7zmcxunc3ta.com
+mhgui.com
 mhoak6gs23qz3.com
 microsoftedgeinsider.com
 midjourney.com
@@ -1832,6 +1843,7 @@ user.mypikpak.com
 userbenchmark.com
 uuidksinc.net
 vabw40.xyz
+vbkr.com
 vcmdiawe.com
 velobank.com
 verb.tw
@@ -1899,6 +1911,7 @@ wuchucloud.net
 ww2r6.com
 www-alv.google-analytics.com
 www-y2mate.com
+www.82bt.com
 www.91cg1.com
 www.defensive-cross.com
 www.google-analytics.com
@@ -1912,6 +1925,7 @@ www.huangguaai07.com
 www.linkedin.com.cdn.cloudflare.net
 www.longwear.pro
 www.microchip.com
+www.mrds66.com
 www.reddit.com
 www.scribd.com
 www.sotwe.com
@@ -2102,7 +2116,11 @@ zlibp.ru
 zlibq.ru
 zlibr.ru
 zlibrarya.online
+zlibrarya.ru
 zlibraryd.online
+zlibrarym.ru
+zlibraryp.ru
+zlibrarys.ru
 zlibs.ru
 zlibt.ru
 zlibu.online
