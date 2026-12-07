@@ -6,6 +6,9 @@
 10086.online-cmcc.cn
 10jqka.com.cn
 115.com
+123245.com
+123684.com
+123pan.cn
 12413900.sched.legopic2-dk.tdnsv6.com
 126.net
 137945f834029a0773638af45defed6d.rdt.tfogc.com
@@ -101,6 +104,7 @@ ami4ijpx.sched.sma-dk.tdnsstic1.cn
 analytics.95516.com.wscdns.com
 antifraud.cup.com.cn.wscvip.cn
 any.cdn-go.cn.sched.legopic2-dk.tdnsv6.com
+anydesk.com.cn
 anyscdn.com
 anythinktech.com
 aocde.com
@@ -156,6 +160,7 @@ bailingual-assets.alipay.com.queniuak.com
 bailingual.marmot-cloud.com.w.cdngslb.com
 baishangeek.cn
 baisiweiting.com
+baite666.com
 bankcomm.cn
 bankcomm.com
 batch08.sched.sma-dk.tdnsstic1.cn
@@ -254,6 +259,7 @@ cip.cc
 citicbank.cn
 citicbank.com
 cjjd14.com
+cjjd19.com
 ckipmbiz.sched.sma-dk.tdnsstic1.cn
 cl-data.ads.heytapmobi.com
 cl2009.com
@@ -402,6 +408,7 @@ einfo.icbc.com.cn
 eiop.icbc.com.cn.wscdns.com
 elis-smp-ubas-new.lifeapp.pingan.com.cn
 enacdn.net
+ename.net
 epass.icbc.com.cn
 error.taobao.com.danuoyi.tbcache.com
 es.elemecdn.com.queniuak.com
@@ -772,6 +779,7 @@ migu.cn
 mijia.tech
 mims.icbc.com.cn
 mimscmp.icbc.com.cn
+mingfucdn.com
 mingfuyun.com
 miot-spec.org
 miui.com
@@ -824,6 +832,7 @@ nhsa.gov.cn
 njcb.com.cn
 njgdmm.com
 nju.edu.cn
+nodaroo.com
 norglo.com
 novaloom.cn
 nppbase.cup.com.cn.wscvip.cn
@@ -1040,6 +1049,7 @@ snssdk.com
 so.com
 sogou.com
 solseed.cn
+sourl.cn
 spdb.com.cn
 spdbccc.com.cn
 spostrack.adlm.icbc.com.cn

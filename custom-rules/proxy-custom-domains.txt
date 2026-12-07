@@ -190,6 +190,7 @@ adhigh.net
 adipolo.live
 adition.com
 adjust.com
+adjust.io
 adkernel.com
 adklip.net
 admanmedia.com
@@ -401,12 +402,14 @@ bumbrellapsible.com
 buysellads.com
 buysellads.net
 bvq.me
+bx-msedge.net
 byteroad.top
 c.bing.com
 cachefly.net
 cadent.app
 cake.cash
 cakewallet.com
+canadacentral.cloudapp.azure.com
 canonical.com
 casalemedia.com
 catz41.xyz
@@ -507,6 +510,7 @@ copilot.microsoft.com
 copper6.com
 cosmic-eastus2-ns-00d36985e57d.trafficmanager.net
 cosmic-northcentralus-ns-43ae3b05babb.trafficmanager.net
+cosmic-northcentralus-ns-8916360bbdeb.trafficmanager.net
 cosmic-northcentralus-ns-dc365057d4ee.trafficmanager.net
 counterpath.com
 covid19.rip
@@ -557,6 +561,7 @@ digitalassetlinks.googleapis.com
 dis.criteo.com
 discord.com
 discord.gg
+discordapp.com
 discover-pa.googleapis.com
 discovery.googleapis.com
 dismal-library.pro
@@ -1030,6 +1035,7 @@ linux.do
 linuxjournal.press
 lite.duckduckgo.com
 litnxx.com
+live.com
 livedoor.blog
 livedoor.com
 livedoor.jp
@@ -1213,6 +1219,7 @@ o76327.ingest.sentry.io
 oa.openxcdn.net
 oaistatic.com
 odc.officeapps.live.com
+office.com
 office.net
 ogads-pa.clients6.google.com
 ogads-pa.googleapis.com
@@ -1576,6 +1583,7 @@ sjc-direct-bgp.contextweb.com
 sjsdd.com
 skeeet.me
 skillsllm.com
+skype.com
 smaato.net
 smadex.com
 smallseotools.com
@@ -1685,6 +1693,7 @@ stripchats.social
 stripchats.webcam
 stripchats.website
 stripe.com
+stripe.network
 stripst.com
 strp.chat
 strpst.com
@@ -1798,6 +1807,7 @@ tvtfun.net
 tw-nodes.xyz
 twc.trafficmanager.net
 twimg.club
+twimg.com
 twimg.twitter.map.fastly.net
 twinrdengine.com
 twitch.tv
@@ -1882,6 +1892,7 @@ vwqzqcy5mfw2x.com
 vx323.com
 w55c.net
 w7o346.com
+wac-msedge.net
 wallet.google.com
 walletconnect.org
 wcdnga.com
