@@ -643,8 +643,6 @@ dynamic.x.com.cdn.cloudflare.net
 e-0014.e-msedge.net
 e-book.cash
 e2840.dsca.akamaiedge.net
-e301cf7f769938ed2ccca24f2f65ee31.safeframe.googlesyndication.com
-e3a118b246a4454b5a659a97dd00b972.safeframe.googlesyndication.com
 e673.dsce9.akamaiedge.net
 e86303.dscx.akamaiedge.net
 eamonxg.fun
@@ -688,10 +686,8 @@ eyeota.net
 eyny.com
 ezdmw.org
 f1943w.com
-f56d5d9b772329f6237d0dc1f53b241c.safeframe.googlesyndication.com
 facebook.com
 factory.com
-fad14501d478243360eebb113c875d90.safeframe.googlesyndication.com
 fantia.jp
 fanza.jp
 fastly.net
