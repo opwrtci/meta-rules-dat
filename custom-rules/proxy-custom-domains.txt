@@ -1868,6 +1868,7 @@ vabw40.xyz
 vbkr.com
 vcmdiawe.com
 velobank.com
+venice.ai
 verb.tw
 vercel-dns-016.com
 vercel-dns-017.com
@@ -1914,6 +1915,7 @@ web.app
 web3modal.org
 webvisor.org
 wenxuecity.com
+wesinx.com
 westeurope.cloudapp.azure.com
 westus.cloudapp.azure.com
 whitetrafsa.com
