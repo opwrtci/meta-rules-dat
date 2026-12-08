@@ -1,6 +1,7 @@
 06a75fda3ee9a0baa595dee317f9a045e7ab44c42a7ba8a1.dlied1.cdntips.net
 07bv10rc.sched.sma-dk.tdnsstic1.cn
 0kkkkkt.com
+0xu.cn
 0zyn7nviabsidjybrfwcnxpqworp7mo2.yundunwaf4.com
 10086.cn
 10086.online-cmcc.cn
@@ -47,9 +48,11 @@
 6v9krc2c.sched.sma-dk.tdnsstic1.cn
 6xgc5hin.sched.sma-dk.tdnsstic1.cn
 79075e40d41b3c97-cl2.qcloudwzgj.com
+7x24s.com
 85b0508aa9aa9f73091eb535a185b228bde758f602d82b03.dlied1.cdntips.net
 8a36f330-9.ct.rauqa.cn
 8s4.cn
+91biu.work
 95516.com
 95559.com.cn
 95598pay.com
@@ -210,6 +213,7 @@ bytereplay.zijieapi.com.230b2a2545cfa773.queniuck.com
 c.musicapp.migu.cn
 c.sayhi.360.cn
 c4cbbbd049c9dcd5b713950e65430f3d.rdt.tfogc.com
+caixin.com
 ccb.cn
 ccb.com
 ccb.com.cn
@@ -397,6 +401,7 @@ dxlvs.meituan.com
 easytomessage.com
 ebanking1.ccb.com.cn
 ebanking2.ccb.com.cn
+ebiotrade.com
 ebsnew.boc.cn
 ecitic.com
 edata.bank.ecitic.com
@@ -470,6 +475,7 @@ gtimg.cn
 gtimg.com
 gtm-a4b8.com
 guangguang.cloudvideocdn.taobao.com.w.cdngslb.com
+guazi.com
 guosen.com.cn
 gw.alicdn.com.danuoyi.tbcache.com
 gw.alipayobjects.com.danuoyi.tbcache.com
@@ -575,7 +581,9 @@ inf-weba-v6.hl.vip.meituan.com
 initaa.com
 initaq.com
 initmm.com
+initnn.com
 initpp.com
+inituu.com
 initvv.com
 initzz.com
 ins-0xt2bis9.ias.tencent-cloud.net
@@ -649,6 +657,7 @@ jisuts.com
 jisuzyv.com
 jj.cn
 jjmatch.cn
+jjwxc.com
 jjwxc.net
 jmybt-click.996a.com
 jobr3aobcm5xgtp898ygkui18umtuks3.yundunwaf3.com
@@ -671,6 +680,7 @@ k5-toutiao-ipv6-big-ml.gslb.ksyuncdn.com
 k5-toutiao-ipv6-ml.gslb.ksyuncdn.com
 kdxceol8jtlwrbdejv6vsrstsnxxyarh.yundunwaf3.com
 kimi.com
+kkddosdns.com
 kookong.com
 ks-live.com
 ksapisrv.com
@@ -1076,6 +1086,7 @@ talkingdata.com
 tanwuya.com
 tanx.com
 taobao.net
+taou.com
 tb.ele.me.w.alikunlun.com
 tbcache.com
 tbexpand.alicdn.com.danuoyi.tbcache.com
@@ -1145,6 +1156,7 @@ ty-wxcode2.sched.vodtylego-dk.tdnsvod1.cn
 typed.cn
 tyssr.m.taobao.com.queniuak.com
 u9otqft8qgwblcjxcpstcgkepogr75lx.yundunwaf4.com
+uahao.com
 ubc.online-cmcc.net
 ubsyhipv6.v.bsgslb.cn
 uc.cn
@@ -1175,6 +1187,7 @@ vcltrade.com
 vedcdnlb.com
 vegslb.com
 veilx-edge.com
+venice.ai
 video3-2.pddpic.com.ctadns.cn
 video3.pddpic.com.gccdn.net
 video4-e.pddpic.com.gccdn.net

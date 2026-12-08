@@ -110,6 +110,7 @@
 2-lib.org
 20020810.xyz
 20090910.xyz
+22112211.xyz
 226272.xyz
 2381280.xyz
 266528.xyz
@@ -235,6 +236,7 @@ aidemsrv.com
 aiduanju.one
 aipages.dev
 aishort.top
+aiugirl.com
 ajxcbw4venkwdfe.com
 ak-is2.net
 akadns.net
@@ -318,6 +320,7 @@ asterdex.com
 asterdex.mobi
 asterdex.tv
 astrbot.app
+atlascloud.ai
 atm.office.mira.tm.svc.cloud.microsoft
 atm.outlook.mira.tm.svc.cloud.microsoft
 atwmcd.com
@@ -460,6 +463,8 @@ clarity.ms
 clarium.io
 claude.ai
 claude.com
+clerk.com
+clerkprod-cloudflare.net
 clevertap-prod.com
 clickagy.com
 clickiocdn.com
@@ -641,6 +646,7 @@ dual-s-msedge.net
 dualstack.tls13.taboola.map.fastly.net
 dualstack.twimg.twitter.map.fastly.net
 dualstack.video.twitter.map.fastly.net
+duanju.one
 duckduckgo.com
 dudianshu.app
 dudubaby.github.io
@@ -748,6 +754,7 @@ ftfast.com
 fuckfbi.ru
 fucv65.xyz
 fugg65.xyz
+fullist.dev
 fullres.net
 fundingchoicesmessages.google.com
 fusion-platform.com
@@ -872,6 +879,7 @@ hnc101.ru
 holahupa.com
 holmesmind.com
 home7788.xyz
+hoofei.com
 hs-analytics.net
 hs-scripts.com
 hs100.top
@@ -1200,6 +1208,8 @@ nnmn.store
 noclass.fun
 nocrit.com
 nodejs.org
+nodeseek.com
+nodeseek.org
 nolatec.org
 northcentralus.cloudapp.azure.com
 northeurope.cloudapp.azure.com
@@ -1709,6 +1719,7 @@ subokk.com
 subscriptionsfirstparty-pa.googleapis.com
 substrate.office.com
 sumsub.com
+supabase.co
 superchat.live
 superchatlive.com
 supertop.co
@@ -1825,6 +1836,7 @@ u5s5.com
 ua.news
 ubuntu.com
 udzpel.com
+ugirl.ai
 uidsync.net
 uksouth.cloudapp.azure.com
 ulp1p-pa.googleapis.com
@@ -1871,6 +1883,7 @@ video.twimg.com.cdn.cloudflare.net
 videos.aifukuri.com
 videoxx.com
 vikacg.com
+vimeo.com
 virustotal.com
 visit-server.inmobi-choice.io
 vistarsagency.com
@@ -1898,6 +1911,7 @@ walletconnect.org
 wcdnga.com
 web-vod-xdrive.mypikpak.com
 web.app
+web3modal.org
 webvisor.org
 wenxuecity.com
 westeurope.cloudapp.azure.com
@@ -1905,6 +1919,7 @@ westus.cloudapp.azure.com
 whitetrafsa.com
 whos.tv
 wikimedia.org
+wikipedia.org
 wilothepilo.xyz
 windows.net
 winkandmeet.com
@@ -1999,12 +2014,14 @@ yahoodns.net
 yandex.ru
 yandexadexchange.net
 yeahtargeter.com
+yeeyi.com
 yellowblue.io
 yetipaw.net
 yimg.com
 yimg.jp
 ymmobi.com
 yoti.com
+youtu.be
 youtube.com
 youtubegrab.com
 youtubei.googleapis.com
@@ -2154,4 +2171,5 @@ zliy.ru
 zoiper.com
 zoom.us
 zprfirg54slbzund56h5c.com
+zsky.ai
 zyxelsa.github.io
