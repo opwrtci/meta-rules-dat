@@ -283,6 +283,7 @@ cmbchina.cn
 cmbchina.com
 cmcczjcdnv.ha1ipv6.d.cdn.10086.cn
 cmcczjcdnwebipv4.d.cdn.10086.cn
+cmecloud.cn
 cmpassport.com
 cn-api.anythinktech.com
 cn-msedge.net
@@ -329,6 +330,7 @@ ctrmi.cn
 ctydoh.cn
 cube.elemecdn.com.m.alikunlun.com
 cube.weixinbridge.com
+cubk.cn
 culdata.com
 czbank.com
 d.alicdn.com.w.cdngslb.com
@@ -483,6 +485,7 @@ gweb.dl.bankcomm.com.ctgcdn.com
 gxgif.com
 gxh.material.qq.com.sched.vodtylego-dk.tdnsvod1.cn
 h.cmccapp.coc.10086.cn
+h3c.com
 h5-data.elemecdn.com.w.kunluncan.com
 h5.m.goofish.com.w.cdngslb.com
 hainanidc.cn
@@ -706,6 +709,7 @@ kunlunpi.com
 kunlunsl.com
 kuwo.cn
 kwaionline.com
+kwaiselfcdn.com
 l122-ipv6.gslb.ksyuncdn.com
 l2-toutiao-ipv6-ml.gslb.ksyuncdn.com
 l7-online-creative-onbis-v6.s.dsa.cdnbuild.net
@@ -786,6 +790,7 @@ mi-fds.com
 miaozhen.com
 microfun.cn
 migu.cn
+migufun.com
 mijia.tech
 mims.icbc.com.cn
 mimscmp.icbc.com.cn
@@ -976,6 +981,7 @@ queniuak.com
 queniubg.com
 queniubh.com
 queniubl.com
+queniubm.com
 queniucf.com
 queniuck.com
 queniuiq.com
@@ -1161,6 +1167,7 @@ ubc.online-cmcc.net
 ubsyhipv6.v.bsgslb.cn
 uc.cn
 ucbg2d3w4k3whhicytsq2onsyl57fwnz.yundunwaf1.com
+uclouds3.com
 udache.com
 ufileos.com
 ugcdn.taobao.com.w.alikunlun.com
