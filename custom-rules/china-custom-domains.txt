@@ -29,10 +29,12 @@
 262uxnli.sched.d2.tdnsdp1.cn
 3.cn
 301yjo64.sched.sma-dk.tdnsstic1.cn
+33e3d3.store
 360.cn
 360qhcdn.com
 37.com.cn
 3d2bddb3bd251adc.cdn.jiashule.com
+3gppnetwork.org
 3kl85cy2.sched.sma-dk.tdnsstic1.cn
 406904.sched.legopic2-dk.tdnsv6.com
 46kwytew.sched.skalego-dk.tdnsstic1.cn
@@ -1037,6 +1039,7 @@ sh-tencentclb.cloud
 sh-tencentclb.net
 sh.wxgateway.com
 shadow.elemecdn.com.w.kunlunle.com
+shangou.com
 shark-qq.meituan.com
 shifen.com
 shp.qpic.cn
