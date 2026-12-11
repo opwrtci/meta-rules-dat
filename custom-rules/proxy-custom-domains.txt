@@ -1537,6 +1537,7 @@ saasexch.info
 saawsedge.com
 sabtpledge.com
 safebrowsing.googleapis.com
+saily.com
 sakura.ne.jp
 samphire.gshdw.cyou
 samplicio.us
@@ -2103,6 +2104,7 @@ zaobao.com.sg
 zbook.in
 zeegwet.shop
 zelpio.com
+zendesk.com
 zenithpaltrow.com
 zenmxapps.com
 zetaglobal.io

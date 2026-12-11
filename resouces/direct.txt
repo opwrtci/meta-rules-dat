@@ -32,6 +32,7 @@
 33e3d3.store
 360.cn
 360qhcdn.com
+37.com
 37.com.cn
 3d2bddb3bd251adc.cdn.jiashule.com
 3kl85cy2.sched.sma-dk.tdnsstic1.cn
@@ -246,6 +247,7 @@ cdnhwcbzj102.com
 cdnhwchcg02.com
 cdnhwcljk104.com
 cdnhwclxu105.com
+cdnhwcoph123.com
 cdnhwcqvk105.cn
 cdnhwctnm107.com
 cdnhwcuwd107.cn
@@ -357,6 +359,7 @@ datagw-edge.alipay.com.w.cdngslb.com
 datasec-kmsex-cn.heytapmobi.com
 dataservice.alipayobjects.com.w.cdngslb.com
 datk.anythinktech.com
+dbankcloud.cn
 dbankcloud.com
 dbankedge.cn
 dc.cmicapm.com
@@ -584,6 +587,7 @@ inf-wan.vip.meituan.com
 inf-weba-v6.hl.vip.meituan.com
 initaa.com
 initaq.com
+initff.com
 initmm.com
 initnn.com
 initpp.com
@@ -709,6 +713,7 @@ kunlunno.com
 kunlunpi.com
 kunlunsl.com
 kuwo.cn
+kvps85.com
 kwaionline.com
 kwaiselfcdn.com
 l122-ipv6.gslb.ksyuncdn.com
@@ -739,6 +744,7 @@ livecb.alicdn.com.w.cdngslb.com
 livehwc3.cn
 liveng.alicdn.com.w.kunlunar.com
 lkcoffee.com
+llewan.com
 log1.cmpassport.com
 login.stock.pingan.com
 logsdata.cxkfwn.com
@@ -1017,6 +1023,7 @@ rsimg.sched.sma-dk.tdnsstic1.cn
 rtcxyz.com
 rumt-zh.com
 rus-service-cn.allawntech.com
+rvfdp.com
 s0.d.meituan.net.eo.dnse1.com
 s6110-flv-ml.gslb.ksyuncdn.com
 s6110-ml.gslb.ksyuncdn.com
@@ -1042,6 +1049,7 @@ shangou.com
 shark-qq.meituan.com
 shifen.com
 shp.qpic.cn
+shryou.com
 shv6.servicewechat.com
 sidebar-apps-cn.allawntech.com
 sina.com.cn
@@ -1066,6 +1074,7 @@ smtcdns.com
 snssdk.com
 so.com
 sogou.com
+sohu.com
 solseed.cn
 sourl.cn
 spdb.com.cn
@@ -1094,6 +1103,7 @@ talkingdata.com
 tanwuya.com
 tanx.com
 taobao.net
+taofen8.com
 taou.com
 tb.ele.me.w.alikunlun.com
 tbcache.com
@@ -1214,6 +1224,7 @@ volcddos.com
 volcenginealb.com
 volces.com
 volcfcdndvs1.com
+volcgslb-mlt.com
 volcgtm.com
 volcwaf.com
 vsbo.caiyun.feixin.10086.cn
