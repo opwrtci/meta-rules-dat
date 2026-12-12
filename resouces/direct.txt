@@ -851,6 +851,7 @@ newloc.map.n.shifen.com
 nexusedgeio.com
 nfsq.com.cn
 nhsa.gov.cn
+nj-tencentclb.com
 njcb.com.cn
 njgdmm.com
 nju.edu.cn
@@ -974,6 +975,7 @@ qinglanbaseanycast.com
 qinglanbaseunicast.com
 qiyukf.com
 qlogo.cn
+qmhd87.com
 qnqcdn.net
 qnydns.com
 qpic.cn
@@ -1345,6 +1347,7 @@ zhihu.com
 zhiling2026.com
 zhisanzhao.com
 zhugeio.com
+zijieapi.com
 zj8vze90konwn4phshkkgim964m4qpnl.yundunwaf5.com
 zmwmasme17cahdzdfnhghiyuyfy8rayf.yundunwaf4.com
 zpinddvod.v.bsgslb.cn
