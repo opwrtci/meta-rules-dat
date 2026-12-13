@@ -805,7 +805,6 @@ mims.icbc.com.cn
 mimscmp.icbc.com.cn
 mingfucdn.com
 mingfuyun.com
-mintegral.net
 miot-spec.org
 miui.com
 mmbiz.qpic.cn.sched.legopic1-dk.tdnsv6.com
