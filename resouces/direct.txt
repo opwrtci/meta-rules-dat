@@ -208,6 +208,7 @@ bytedance.com
 bytedns1.com
 bytedns3.com
 bytefcdn.com
+bytegle.tech
 bytegslb.com
 bytelb.net
 byteperf.com
@@ -331,6 +332,7 @@ ctlcdn.net
 ctobsnssdk.com
 ctrmi.cn
 ctydoh.cn
+ctzcdn.cn
 cube.elemecdn.com.m.alikunlun.com
 cube.weixinbridge.com
 cubk.cn
@@ -803,6 +805,7 @@ mims.icbc.com.cn
 mimscmp.icbc.com.cn
 mingfucdn.com
 mingfuyun.com
+mintegral.net
 miot-spec.org
 miui.com
 mmbiz.qpic.cn.sched.legopic1-dk.tdnsv6.com
@@ -1011,6 +1014,7 @@ r5hcyotkxgtkvp2wc2zvmw955diftozn.yundunwaf4.com
 rainyun.com
 ranyangrent.com
 rauqa.cn
+rayjump.com
 render.alipay.com.danuoyi.tbcache.com
 render.alipayobjects.com.w.cdngslb.com
 res.wx.qq.com.sched.legopic1-dk.tdnsv6.com
@@ -1189,6 +1193,7 @@ ugdtimg.com
 uhabo.com
 umdp-monitor.bankcomm.cn
 umeng.com
+unity.cn
 upcard.com.cn
 upos-sz-mirrorbd.bilivideo.com.jkty2.w.bdydns.com
 upqzfile.com
@@ -1225,6 +1230,7 @@ voicecloud.cn
 volcddos.com
 volcenginealb.com
 volces.com
+volcfcdndvs.com
 volcfcdndvs1.com
 volcgslb-mlt.com
 volcgtm.com
@@ -1249,6 +1255,7 @@ wechat.com
 wechatpay.cn
 weibo.cn
 weibocdn.com
+weixin.com
 weixinbridge.com
 wesure.cn
 wework.qpic.cn.sched.legopic1-dk.tdnsv6.com
@@ -1349,6 +1356,7 @@ zhisanzhao.com
 zhugeio.com
 zijieapi.com
 zj8vze90konwn4phshkkgim964m4qpnl.yundunwaf5.com
+zkscwqe.com
 zmwmasme17cahdzdfnhghiyuyfy8rayf.yundunwaf4.com
 zpinddvod.v.bsgslb.cn
 zpwzsts.lkkwip.cn.gccdn.net

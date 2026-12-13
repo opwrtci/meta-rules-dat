@@ -122,6 +122,7 @@
 33446688.xyz
 33across.com
 360playvid.com
+360yield.com
 3666888.xyz
 3lift.com
 3pkf5m0gd.com
@@ -303,6 +304,7 @@ app-measurement.com
 app.adjust.com
 appier.net
 applovin.com
+applvn.com
 appnerve.net
 appsflyer.com
 appsflyersdk.com
@@ -413,6 +415,7 @@ cachefly.net
 cadent.app
 cake.cash
 cakewallet.com
+camxh.com
 canadacentral.cloudapp.azure.com
 canonical.com
 casalemedia.com
@@ -464,6 +467,7 @@ clarity.ms
 clarium.io
 claude.ai
 claude.com
+clean.gg
 clerk.com
 clerkprod-cloudflare.net
 clevertap-prod.com
@@ -1022,6 +1026,7 @@ launchdarkly.com
 lb.eu-1-id5-sync.com
 lbsline001.xyz
 ldstatic.com
+leathercamroom.com
 leftist.ru
 lemmatechnologies.com
 lezhinhanman.com
@@ -1097,6 +1102,7 @@ media.net
 media6degrees.com
 mediago.io
 mediagotechnology.com
+medialhot.shop
 mediasquare.fr
 mediavine.com
 medium.com
@@ -1168,6 +1174,7 @@ myfreesky.online
 mygaru.com
 mymyatt.net
 mynana.org
+mynkai.com
 myphonenumbers-pa.googleapis.com
 mypikpak.com
 mywebcamroom.com
@@ -1244,6 +1251,7 @@ omnitagjs.com
 omtrdc.net
 on.aws
 onaudience.com
+one.one
 onead.com.tw
 oneclient.sfx.ms
 onelink.me
@@ -1302,6 +1310,7 @@ phprcdn.com
 picarta.ai
 picdn.vip
 picjs.xyz
+pinklion.io
 pinterest.com
 pippio.com
 pixel-sync.trafficmanager.net
@@ -1660,11 +1669,13 @@ static0001.xyz
 static0002.xyz
 stats.g.doubleclick.net
 steamtools.net
+stheadline.com
 stickyadstv.com
 storagexhd.com
 storygize.net
 streamhls.click
 streaming.split.io
+streamlivexh.com
 strip-chat.app
 strip-chat.chat
 strip-chat.club
@@ -1935,6 +1946,7 @@ wikipedia.org
 wilothepilo.xyz
 windows.net
 winkandmeet.com
+winudf.com
 wise.com
 withgoogle.com
 withraven.ai
@@ -2023,8 +2035,10 @@ y2meta-uk.com
 y6w55pkwda6goxp.com
 yahoo.com
 yahoodns.net
+yandex.net
 yandex.ru
 yandexadexchange.net
+yastatic.net
 yeahtargeter.com
 yeeyi.com
 yellowblue.io
