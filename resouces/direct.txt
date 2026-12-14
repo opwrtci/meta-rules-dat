@@ -1,3 +1,4 @@
+007ka.cn
 06a75fda3ee9a0baa595dee317f9a045e7ab44c42a7ba8a1.dlied1.cdntips.net
 07bv10rc.sched.sma-dk.tdnsstic1.cn
 0kkkkkt.com
@@ -41,6 +42,7 @@
 4a8.cn
 52fpgsya.sched.vodtylego-dk.tdnsvod1.cn
 58.com
+58zhibo.net
 5uv2ocauoro0kbeq7o5i5cim623i8t0knms2pji0asics822ru084d6.wuchucloud.cn
 60190.com
 616pic.com
@@ -380,6 +382,7 @@ dingtalk.com
 dingxiang-inc.com
 dispatch-auto.bytecdn.com.gtm.byte008.com
 dizgslb.com
+dlcrm.cn
 dldir1v6.qq.com.w.kunluncan.com
 dmnj01.xnq.r.10086.cn
 dnm.ink
@@ -494,6 +497,7 @@ h.cmccapp.coc.10086.cn
 h3c.com
 h5-data.elemecdn.com.w.kunluncan.com
 h5.m.goofish.com.w.cdngslb.com
+h5cmpassport.com
 hainanidc.cn
 hanqiuming888.com
 haoportal.huazhu.com.eo.dnse1.com
@@ -547,7 +551,6 @@ hub5pr.v6.phub.sandai.net
 hudong.alicdn.com.danuoyi.tbcache.com
 huodong.taobao.com.danuoyi.tbcache.com
 huxiu.com
-huzos.cn
 hzshudian.com
 i.bot.heytapmobi.com
 i.browser.heytapmobi.com
@@ -933,6 +936,7 @@ pool-aa-sse.pingan.com.cn.cdngtm.com
 pool.ntp.org
 pop2me.com
 poplayer.template.alibaba.com.w.cdngslb.com
+popupgrade.com
 portal101.cn
 pr.m.hub.sandai.net
 prism-report-custom.dreport.meituan.net.eo.dnse1.com
@@ -1212,6 +1216,8 @@ vcltrade.com
 vedcdnlb.com
 vegslb.com
 veilx-edge.com
+vhall.com
+vhallyun.com
 video3-2.pddpic.com.ctadns.cn
 video3.pddpic.com.gccdn.net
 video4-e.pddpic.com.gccdn.net
@@ -1370,3 +1376,4 @@ zwtianshangm.com
 zx-vod-gzb-a.gtm.s.glb4.com
 zxcard.cn
 zyinlianyx.v.bsgslb.cn
+zzcyx1688.cn

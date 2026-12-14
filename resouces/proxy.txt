@@ -98,7 +98,6 @@
 1314883.xyz
 1736js88.com
 17760704.ru
-182682.xyz
 19450509.ru
 194593.ru
 1abb98311a.com
@@ -519,10 +518,6 @@ cookielaw.org
 coosync.com
 copilot.microsoft.com
 copper6.com
-cosmic-eastus2-ns-00d36985e57d.trafficmanager.net
-cosmic-northcentralus-ns-43ae3b05babb.trafficmanager.net
-cosmic-northcentralus-ns-8916360bbdeb.trafficmanager.net
-cosmic-northcentralus-ns-dc365057d4ee.trafficmanager.net
 counterpath.com
 covid19.rip
 cpmstar.com
@@ -904,6 +899,7 @@ huoquzhishi.xyz
 huosucdn.com
 huyajs.com
 huyall.com
+huzos.cn
 hybrid.ai
 i.postimg.cc
 i.ytimg.com
@@ -1908,6 +1904,7 @@ videoxx.com
 vikacg.com
 vimeo.com
 virustotal.com
+visa.com
 visit-server.inmobi-choice.io
 vistarsagency.com
 vitting.org
