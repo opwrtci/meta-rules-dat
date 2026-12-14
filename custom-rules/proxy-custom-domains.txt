@@ -1296,6 +1296,7 @@ paypalobjects.com
 pbs.twimg.com
 pbs.twimg.com.cdn.cloudflare.net
 pch.cool
+pddpic.com
 pdffree.store
 pdst.fm
 people-pa.googleapis.com
@@ -1948,8 +1949,10 @@ winudf.com
 wise.com
 withgoogle.com
 withraven.ai
+wldmarket.com
 workercdn.com
 workspacevideo-pa.googleapis.com
+wp.com
 wp.pl
 wr.x.com
 writesomething.sbs
