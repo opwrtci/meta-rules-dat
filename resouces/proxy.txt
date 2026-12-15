@@ -130,6 +130,7 @@
 41tti0auoro0kbeq7o5i5cim623i8t0knms2pji0asics822ru1brke.wuchucloud.net
 441001.xyz
 491001.ru
+4dex.io
 51papaya-api.b-cdn.net
 51papaya.com
 522699.xyz
@@ -224,6 +225,7 @@ adtech.ink
 adtidy.org
 adtng.com
 adx.adform.net
+adxbid.info
 aelionvel.com
 affec.tv
 africa.com
@@ -312,6 +314,7 @@ aralego.net
 archive.org
 archiveoasis.com
 arcxingye.github.io
+arrogancedanderuntruth.com
 arstechnica.com
 article.sk
 articles.sk
@@ -358,6 +361,7 @@ bance.jp
 bankofjiangsu.com
 baoyu.io
 bb.lijit.com
+bcdnx.com
 bcp.crwdcntrl.net
 becdn.net
 beiruo.xyz
@@ -438,6 +442,7 @@ cdn54405831.ahacdn.me
 cdn62542989.ahacdn.me
 cdn77.org
 cdninstagram.com
+cdnpf.com
 cdntrex.com
 cds.taboola.com
 ce.adv.lijit.com
@@ -518,6 +523,7 @@ cookielaw.org
 coosync.com
 copilot.microsoft.com
 copper6.com
+corsetcamroom.com
 counterpath.com
 covid19.rip
 cpmstar.com
@@ -659,10 +665,12 @@ dyna.wikimedia.org
 dynamic.x.com.cdn.cloudflare.net
 e-0014.e-msedge.net
 e-book.cash
+e-planning.net
 e2840.dsca.akamaiedge.net
 e673.dsce9.akamaiedge.net
 e86303.dscx.akamaiedge.net
 eamonxg.fun
+earringsatisfiedsplice.com
 eastus.cloudapp.azure.com
 eastus2.cloudapp.azure.com
 eastwestbank.com
@@ -676,6 +684,7 @@ edge.run
 edgedl.me.gvt1.com
 edgekey.net
 edgesuite.net
+egotisticexcavateplywood.com
 ehczece80.rcjgrh3wjq.cc
 eiscprts.com
 eizzih.com
@@ -692,6 +701,7 @@ ep1.adtrafficquality.google
 ep2.adtrafficquality.google
 eqtv.io
 es344.com
+eskimi.com
 etahub.com
 etherscan.io
 eu-1-id5-sync.com
@@ -728,6 +738,7 @@ firebaseremoteconfigrealtime.googleapis.com
 firefox.com
 flagcdn.com
 flashnet.xyz
+flipp.com
 flowcontrol.dcdn.mypikpak.com
 floxis.tech
 fonts.googleapis.com
@@ -795,6 +806,7 @@ glance.net
 glancecdn.net
 global.px.quantserve.com
 globalcdn.co
+gn01.top
 gname.net
 gnome.org
 go-mpulse.net
@@ -802,6 +814,7 @@ go7bx3pbnvfzhbw3wj2endxtc.com
 goadserver.com
 gocm-jp.c.appier.net.akadns.net
 godaddy.com
+godkc.com
 gogukypynijoxy.com
 goodpics.net
 google-bidout-d.openx.net
@@ -860,6 +873,7 @@ hcaptcha.com
 health-a10b.mypikpak.com
 heh6gd5fbg2sf6dmf22qic.com
 helpshift.com
+helvid.com
 hersav.me
 hexagon-cdn.com
 hg4akqq4gf6wi6laexn.com
@@ -1046,6 +1060,7 @@ linux.do
 linuxjournal.press
 lite.duckduckgo.com
 litnxx.com
+litv.tv
 live.com
 livedoor.blog
 livedoor.com
@@ -1053,6 +1068,7 @@ livedoor.jp
 liveintent.com
 livejasmin.com
 liveoauth.com
+livexh.com
 liz01.com
 lj260522.top
 lm-dns.com
@@ -1060,6 +1076,7 @@ lmadps.jp
 lmm22.com
 lmm85.com
 ln-0007.ln-msedge.net
+lndata.com
 locationhistory-pa.googleapis.com
 locationhistoryplacedetails-pa.googleapis.com
 login.live.com
@@ -1077,6 +1094,7 @@ m.youtube.com
 ma2-direct-bgp.contextweb.com
 mafd81.xyz
 magsrv.com
+manhuagui.com
 manyvids.com
 maoyanimg.top
 maoyanplay.top
@@ -1227,6 +1245,7 @@ nrich.ai
 ntvpforever.com
 numblefingers.com
 nygsz1610.com
+nyloncamroom.com
 nytimes.com
 nyu101.ru
 o30969.ingest.us.sentry.io
@@ -1244,6 +1263,7 @@ ohttp-relay-safebrowsing-android.google.fastly-edge.com
 okara.ai
 okcoin.com
 okx.com
+om-meta.com
 omnitagjs.com
 omtrdc.net
 on.aws
@@ -1276,6 +1296,8 @@ orzonera.yingt.fun
 osano.com
 otto.de
 oulehdtv.com
+ourdreamersai18.com
+ourl.co
 outbrain.map.fastly.net
 outbrain.org
 ouyich.biz
@@ -1326,7 +1348,9 @@ play-lh.googleusercontent.com
 play.google.com
 play.googleapis.com
 playatoms-pa.googleapis.com
+playfree.sbs
 playhubconnect.com
+playrandom.click
 playstoregatewayadapter-pa.googleapis.com
 playwire.com
 pleasetellthem.com
@@ -1358,6 +1382,8 @@ pse6wnhprua2xzwkqntu7z4.com
 ptelastaxo.com
 pttweb.cc
 pubads.g.doubleclick.net
+pubeasy.io
+pubfuture-ad.com
 publicintellect.com
 publicnode.com
 pubmatic.com
@@ -1421,6 +1447,7 @@ rollbar.com
 rou.video
 router.bittorrent.com
 router.utorrent.com
+routingsrvr.com
 rp.shub.mypikpak.com
 rqtrk.eu
 rr1---sn-2op5q5-5u.gvt1.com
@@ -1540,6 +1567,7 @@ s.seedtag.com
 s.twitter.com
 s0.2mdn.net
 s3-w.us-east-1.amazonaws.com
+s3xified.com
 saasexch.info
 saawsedge.com
 sabtpledge.com
@@ -1576,6 +1604,7 @@ semasio.net
 sentry-cdn.com
 sentry.io
 serenn.ai
+servenobid.com
 serverbid.com
 servicesadmedia.com
 sexyai.ai
@@ -1591,6 +1620,7 @@ shields.io
 shit6.xyz
 shogun.cat
 shopee.com
+shopfully.com
 shopify.com
 short.gy
 shyajio.com
@@ -1611,6 +1641,7 @@ smadex.com
 smallseotools.com
 smartadserver.com
 smartytech.io
+smartytouch.co
 smilewanted.com
 snapany.com
 snapchat.com
@@ -1675,6 +1706,7 @@ streamhls.click
 streaming.split.io
 streamlivexh.com
 strip-chat.app
+strip-chat.best
 strip-chat.chat
 strip-chat.club
 strip-chat.direct
@@ -1770,7 +1802,10 @@ t0.gstatic.com
 t13.io
 taboola.com
 tags.crwdcntrl.net
+tagtoo.co
 tailscale.com
+taiwanmedia.org
+tamedia.com.tw
 tangooserver.com
 taosedao.lol
 tapad.com
@@ -1791,6 +1826,7 @@ tenor.com
 tesorf.com
 thai-books.sk
 theagenticx.ai
+thecas.xyz
 thedd.online
 threads.com
 threads.net
@@ -1864,10 +1900,13 @@ umami.is
 umq.me
 unfettered.pw
 unity.com
+uno-geo-dns.com
 unpkg.com
 unrulymedia.com
 update.googleapis.com
 upload.app
+upload18.cc
+upload18.com
 ups.analytics.yahoo.com
 url-encode-decode.com
 urlimage.cc
@@ -1886,6 +1925,7 @@ uuidksinc.net
 vabw40.xyz
 vbkr.com
 vcmdiawe.com
+vdo.ai
 velobank.com
 venice.ai
 verb.tw
@@ -1910,6 +1950,7 @@ visit-server.inmobi-choice.io
 vistarsagency.com
 vitting.org
 vivodemisrentas.net
+vm5apis.com
 vmss-clarity-ingest-eus2-f.eastus2.cloudapp.azure.com
 vmss-clarity-ingest-ncus-c.northcentralus.cloudapp.azure.com
 vmss-clarity-tag-eus2.eastus2.cloudapp.azure.com

@@ -438,6 +438,7 @@ fbi3vmquoro0kbeq7o5i5cim623i8t0knms2pji0asics822ru0669e.wuchucloud.cn
 fbi3vu2uoro0kbeq7o5i5cim623i8t0knms2pji0asics822ru05ipe.wuchucloud.cn
 fbnv8dauoro0kbeq7o5i5cim623i8t0knms2pji0asics822ru0f82e.wuchucloud.cn
 fcapi.jpush.cn
+fcloudpaas.cn
 fe-web-v6.hl.vip.meituan.com
 featureinfo-service-cn.allawntech.com
 fengkongcloud.com
@@ -771,7 +772,6 @@ m5.d.meituan.net.eo.dnse1.com
 m5zv3vks.sched.sma-dk.tdnsstic1.cn
 m6.d.meituan.net.eo.dnse1.com
 maam.pingan.com.cn
-manhuagui.com
 manlaxycloud.com
 map.sgcc.com.cn.ctdns.cn
 maplocatesdksnapshot.dreport.meituan.net.eo.dnse1.com
