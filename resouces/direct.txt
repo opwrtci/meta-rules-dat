@@ -1042,6 +1042,7 @@ sau-server-cn.allawntech.com
 sbdns.top
 scc.bytedance.com.queniuyk.com
 sd.cname3.getui.com
+sdbao.com
 sdkconfig.igtm.tlivesdk.com
 sdss.boc.cn
 seeds-sina.xycdn.com.gslb.kuiniuca.com
@@ -1059,6 +1060,7 @@ shark-qq.meituan.com
 shifen.com
 shp.qpic.cn
 shryou.com
+shuidichou.com
 shv6.servicewechat.com
 sidebar-apps-cn.allawntech.com
 sina.com.cn
@@ -1068,7 +1070,6 @@ sinajs.cn
 singgnetworkcdn.com
 sipnj05.xnq.r.10086.cn
 sis-ipv6.jpush.cn
-skytigris.cn
 skytigris.com
 skywalking-fe-http.jk.cn
 slb-p2p.vcloud.ks-live.com

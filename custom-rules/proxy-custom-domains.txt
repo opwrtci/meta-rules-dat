@@ -156,6 +156,7 @@
 95427279.xyz
 975360101.xyz
 9993721.xyz
+9router.com
 a-mo.net
 a-mx.com
 a-mx.net
@@ -378,6 +379,8 @@ bidr.io
 bidswitch.net
 bidtheatre.com
 bigabidserv.com
+biggo.com
+biggo.com.tw
 binance.com
 binance.info
 bing123.com
@@ -496,6 +499,7 @@ cm-mx.advolve.io
 cm-us.advolve.io
 cm.bluevoox.com
 cm.g.doubleclick.net
+cmoney.tw
 cmp.inmobi.com
 cms.quantserve.com
 cn101.ru
@@ -674,8 +678,10 @@ earringsatisfiedsplice.com
 eastus.cloudapp.azure.com
 eastus2.cloudapp.azure.com
 eastwestbank.com
+easyai.icu
 eb2.3lift.com
 ec424.com
+eclick.vn
 edge-cloudmessaging-access-point-aks-prod-eus.eastus.cloudapp.azure.com
 edge-metaclaw-http.c10r.facebook.com
 edge-mobile-static.azureedge.net
@@ -775,6 +781,7 @@ g5bfzbwd3njtczq33eig.com
 galgame.dev
 gameswhitelisted.googleapis.com
 gamoshi.io
+gamsgo.com
 gasipedibexide.com
 gcbt.net
 gcorelabs.com
@@ -1013,6 +1020,7 @@ kazumi.fyi
 kcai.eu
 kebucks.com
 keepandroidopen.org
+keycard.ai
 keyhamates.com
 kid101.ru
 kid1412.buzz
@@ -1076,6 +1084,7 @@ lmadps.jp
 lmm22.com
 lmm85.com
 ln-0007.ln-msedge.net
+ln-msedge.net
 lndata.com
 locationhistory-pa.googleapis.com
 locationhistoryplacedetails-pa.googleapis.com
@@ -1103,12 +1112,14 @@ marketingplatform.google.com
 marketiq.com
 marphezis.com
 marzaent.com
+mashdigi.com
 match.adsrvr.org
 match.prod.bidr.io
 mathjax.org
 mavrtracktor.com
 mayzaent.com
 mc.yandex.ru
+mcpmarket.com
 mdav1.net
 media-amazon.com
 media.lizdj010.com
@@ -1125,6 +1136,7 @@ mervanoz.com
 meta.ai
 meta.com
 metaaivm.com
+meteoraweb.com
 metricswpsh.com
 meuslivros.online
 mezha.net
@@ -1215,6 +1227,7 @@ net.coffee
 net64.club
 netflix.com
 neverless.com
+newmitbbs.com
 nextmillmedia.com
 nexusmods.com
 nexx360.io
@@ -1271,6 +1284,7 @@ onaudience.com
 one.one
 onead.com.tw
 oneclient.sfx.ms
+onedrive.com
 onelink.me
 onetag-sys.com
 onetrust.com
@@ -1596,6 +1610,7 @@ scrubbingcenter.com
 scupio.com
 sdk.split.io
 searchnotifications-pa.googleapis.com
+secureauth.com
 securepubads.g.doubleclick.net
 securitydomain-pa.googleapis.com
 sedo.com
@@ -1636,6 +1651,7 @@ sjsdd.com
 skeeet.me
 skillsllm.com
 skype.com
+skytigris.cn
 smaato.net
 smadex.com
 smallseotools.com
@@ -1852,6 +1868,7 @@ tpc.googlesyndication.com
 tr.blismedia.com
 track-eu.adformnet.akadns.net
 trackwilltrk.com
+tradesmax.com
 tradeup.com
 trafficjunky.com
 trafficjunky.net
@@ -1921,12 +1938,14 @@ usepylon.com
 user-data-apac-jp.bidswitch.net
 user.mypikpak.com
 userbenchmark.com
+usercontent.goog
 uuidksinc.net
 vabw40.xyz
 vbkr.com
 vcmdiawe.com
 vdo.ai
 velobank.com
+veloceed.com
 venice.ai
 verb.tw
 vercel-dns-016.com
@@ -1955,6 +1974,8 @@ vmss-clarity-ingest-eus2-f.eastus2.cloudapp.azure.com
 vmss-clarity-ingest-ncus-c.northcentralus.cloudapp.azure.com
 vmss-clarity-tag-eus2.eastus2.cloudapp.azure.com
 vmss-clarity-tag-sea.southeastasia.cloudapp.azure.com
+vnecdn.net
+vnexpress.net
 voilatile-pa.googleapis.com
 voisetech.rtb-as-useast.ak-is2.net
 voledevice-pa.googleapis.com
@@ -2053,6 +2074,7 @@ xhlive.stream
 xhname.com
 xifanacg.com
 xingye.me
+xkk1.github.io
 xlivesex.com
 xluuss.com
 xlviiirdr.com
