@@ -6,6 +6,7 @@
 0902797.xyz
 090600.xyz
 0i0i0i0.com
+100ycdn.com
 101-b.online
 101-c.online
 101-e.online
@@ -559,12 +560,15 @@ dcc3.com
 dclk-match.dotomi.com
 dcs-ups.g03.yahoodns.net
 de5.net
+deepfakedetector.ai
 deepintent.com
 deepl.com
+deepmind.google
 default.exp-tas.com
 deliverimp.com
 delivrfy.cloud
 demandbase.com
+deploy.com
 desuwa.me
 deviceintegritytokens-pa.googleapis.com
 devn81.xyz
@@ -774,6 +778,7 @@ fucv65.xyz
 fugg65.xyz
 fullist.dev
 fullres.net
+fullstory.com
 fundingchoicesmessages.google.com
 fusion-platform.com
 fuzb14.xyz
@@ -824,6 +829,7 @@ godaddy.com
 godkc.com
 gogukypynijoxy.com
 goodpics.net
+google-analytics.com
 google-bidout-d.openx.net
 google.cn
 google.co.jp
@@ -839,6 +845,7 @@ googleapis.com
 googlehosted.com
 googlehosted.l.googleusercontent.com
 googlesyndication.com
+googletagmanager.com
 googletagservices.com
 googleusercontent.com
 googlevideo.com
@@ -890,6 +897,7 @@ hightouch-events.com
 hinet.net
 history.google.com
 history.l.google.com
+hivemoderation.com
 hk-cdn.youngle.tech
 hk01.com
 hkez.com
@@ -1639,6 +1647,7 @@ shopfully.com
 shopify.com
 short.gy
 shyajio.com
+sightengine.com
 signaler-pa.googleapis.com
 singlelogin.re
 sinica.edu.tw
@@ -1687,6 +1696,7 @@ spline003.xyz
 spline004.xyz
 spline006.xyz
 split.map.fastly.net
+spo-msedge.net
 spotify.com
 sprig.com
 springserve.com
@@ -1794,6 +1804,7 @@ supportsnapwc.com
 surrit.com
 survicate-cdn.com
 survicate.com
+svc.ms
 swfallback.top
 swiftkey.com
 swiftycdn.net
@@ -1844,6 +1855,7 @@ thai-books.sk
 theagenticx.ai
 thecas.xyz
 thedd.online
+thehive.ai
 threads.com
 threads.net
 thrtle.com
@@ -1954,6 +1966,7 @@ vercel-dns.com
 vergecloud.com
 veritasforall.store
 veryreport.com
+vhou.net
 via.google
 video-s.twimg.com
 video.iwanna.tv

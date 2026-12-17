@@ -686,6 +686,7 @@ jspcdn.cn
 jszwfw.gov.cn
 jszx.cdn48.dun222.com
 jszxjiqun8.cdn.dun222.com
+jtthink.com
 k1-biligame.gslb.ksyuncdn.com
 k122-ipv6.gslb.ksyuncdn.com
 k2-dy-ml.gslb.ksyuncdn.com
@@ -1141,6 +1142,7 @@ tencent-cloud.net
 tencent.cn
 tencentclb.com
 tencentcloudapi.com
+tencentcos.cn
 tencentmusic.com
 tenpay.com
 teo-rum.com
