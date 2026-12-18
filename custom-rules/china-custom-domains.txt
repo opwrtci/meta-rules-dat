@@ -198,6 +198,7 @@ boc.cn
 bokecorp.com
 botnj02.xnq.r.10086.cn
 boxiantech.com
+bsccdn.com
 bsclink.cn
 bsgslb.cn
 bsgslb.com
@@ -480,6 +481,7 @@ gitcode.com
 gjzq.com.cn
 glb4.com
 glsc.com.cn
+gov.cn
 growingio.com
 gslb-cn.cdo.heytapmobi.com
 gszyi.com
@@ -592,11 +594,13 @@ inf-venusup-v6.hl.vip.meituan.com
 inf-wan.vip.meituan.com
 inf-weba-v6.hl.vip.meituan.com
 initaa.com
+initaf.com
 initaq.com
 initff.com
 initmm.com
 initnn.com
 initpp.com
+inittt.com
 inituu.com
 initvv.com
 initzz.com
@@ -854,6 +858,7 @@ newcall.5gnewcall.cn
 newclient.map.n.shifen.com
 newds-api-cn-01.allawntech.com
 newloc.map.n.shifen.com
+news.cn
 nexusedgeio.com
 nfsq.com.cn
 nhsa.gov.cn
@@ -1143,6 +1148,7 @@ tencent.cn
 tencentclb.com
 tencentcloudapi.com
 tencentcos.cn
+tencentcs.com
 tencentmusic.com
 tenpay.com
 teo-rum.com
