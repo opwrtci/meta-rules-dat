@@ -121,6 +121,7 @@
 320110.xyz
 33446688.xyz
 33across.com
+33e3d3.store
 360playvid.com
 360yield.com
 3666888.xyz
@@ -224,6 +225,7 @@ adsrv.net
 adsrvr.org
 adstanding.com
 adster.tech
+adtarget.biz
 adtech.ink
 adtidy.org
 adtng.com
@@ -287,9 +289,11 @@ androidplatformbackuprestore-pa.googleapis.com
 anibt.net
 anime7.top
 aniview.com
+anonymised.io
 anthropic.com
 antigravity.google
 anymind360.com
+anyrtb.com
 ap-ea.asia
 api-drive.mypikpak.com
 api-stream.twitter.com
@@ -363,6 +367,7 @@ balabat.com
 bance.jp
 bankofjiangsu.com
 baoyu.io
+basp65.xyz
 bb.lijit.com
 bcdnx.com
 bcp.crwdcntrl.net
@@ -383,6 +388,7 @@ bidtheatre.com
 bigabidserv.com
 biggo.com
 biggo.com.tw
+bihw82.xyz
 binance.com
 binance.info
 bing123.com
@@ -453,6 +459,7 @@ cds.taboola.com
 ce.adv.lijit.com
 centralus.cloudapp.azure.com
 cerdma.com
+cexd14.xyz
 cfapi.workers.dev
 cfline001.com
 cfline003.xyz
@@ -527,6 +534,7 @@ convertio.co
 convertio.me
 cookielaw.org
 coosync.com
+cootlogix.com
 copilot.microsoft.com
 copper6.com
 corsetcamroom.com
@@ -695,6 +703,7 @@ edge.run
 edgedl.me.gvt1.com
 edgekey.net
 edgesuite.net
+eflirt.ai
 egotisticexcavateplywood.com
 ehczece80.rcjgrh3wjq.cc
 eiscprts.com
@@ -736,6 +745,7 @@ featureassets.org
 februaent.com
 fedoraproject.org
 feebee.tw
+femb77.xyz
 ffbbbdc6d3c353211fe2ba39c9f744cd.com
 fh-wgt.com
 filters.adtidy.org
@@ -790,6 +800,7 @@ gamoshi.io
 gamsgo.com
 gasipedibexide.com
 gcbt.net
+gcdn.co
 gcorelabs.com
 gdstudio.xyz
 geller-pa.googleapis.com
@@ -804,6 +815,7 @@ geospy.ai
 ger101.ru
 german-books.sk
 germanywestcentral.cloudapp.azure.com
+getadmiral.com
 getloli.com
 gh-proxy.com
 ghfast.top
@@ -939,10 +951,12 @@ i2pp.com
 iad-2-sync.go.sonobi.com
 ib.adnxs.com
 ib.anycast.adnxs.com
+icanhazip.com
 id-a-mx.b-cdn.net
 id5-sync.com
 id5-tech.io
 idayer.com
+ident.me
 idlerelief.com
 idsequoia.ai
 idx.shub.mypikpak.com
@@ -1012,6 +1026,7 @@ jff6rwg7c2vif.com
 jinkela.app
 jj7l.com
 jkforum.net
+jkl-sub.com
 jnn-pa.googleapis.com
 jopeki.com
 jp.net
@@ -1020,6 +1035,7 @@ jquerycdn.club
 js7k.com
 jsfiz.com
 jsmsat.com
+jugq71.xyz
 juneworewyjyna.com
 justservingfiles.net
 kali.download
@@ -1041,12 +1057,14 @@ kid1412.su
 kiro.dev
 kiteyuan.info
 kiwibrowser.com
+kkdnsv1.com
 kkke.xyz
 koct98.xyz
 kraken.com
 krushmedia.com
 kryptonim.com
 kxcdn.com
+lacz71.xyz
 ladsp.com
 lahmmm1027.github.io
 lai-0602.com
@@ -1055,6 +1073,7 @@ launchdarkly.com
 lb.eu-1-id5-sync.com
 lbsline001.xyz
 ldstatic.com
+league-m.media
 leathercamroom.com
 leftist.ru
 lemmatechnologies.com
@@ -1075,6 +1094,7 @@ librezerba.ch
 life360.com
 lightspark.com
 lijit.com
+linkly.is
 linux.do
 linuxjournal.press
 lite.duckduckgo.com
@@ -1198,6 +1218,7 @@ mr-b01.tm-azurefd.net
 ms-cookie-sync.presage.io
 ms-cookie-sync.prod.cloud.ogury.io
 msn.com
+mtgglobals.com
 mug.criteo.com
 mulewosizeseha.com
 muse.ai
@@ -1310,6 +1331,7 @@ openai.com
 opendelta.org
 openfpcdn.io
 openfreemap.org
+openwebmp.com
 openx.net
 openzlib.link
 opera.com
@@ -1329,6 +1351,7 @@ outbrain.map.fastly.net
 outbrain.org
 ouyich.biz
 ov1o.com
+overlayplaygrouptrimester.com
 ovhnextmillmedia.com
 ovscdns.net
 p-smith.com
@@ -1376,6 +1399,7 @@ play-lh.googleusercontent.com
 play.google.com
 play.googleapis.com
 playatoms-pa.googleapis.com
+playdigo.com
 playfree.sbs
 playhubconnect.com
 playrandom.click
@@ -1588,6 +1612,7 @@ rtbscale.com
 rtbsuperhub.com
 rtbwise.com
 rtmark.net
+rttrk.com
 rubiconproject.com
 run.app
 runative-syndicate.com
@@ -1613,6 +1638,7 @@ sc-gw.com
 sc-static.net
 sc7.com
 scalar.com
+scalibur.io
 scashwl.com
 schwab.com
 scope3.com
@@ -1627,6 +1653,7 @@ searchnotifications-pa.googleapis.com
 sec.gov
 secureauth.com
 securepubads.g.doubleclick.net
+securityannex.net
 securitydomain-pa.googleapis.com
 sedo.com
 seedtag.com
@@ -1656,6 +1683,7 @@ short.gy
 shyajio.com
 sightengine.com
 signaler-pa.googleapis.com
+silv25.xyz
 singlelogin.re
 sinica.edu.tw
 sintral.me
@@ -1681,6 +1709,7 @@ snapchat.com
 snapcraft.io
 snaptrckr.fun
 snapwc.com
+snigelweb.com
 snow930.github.io
 sojern.com
 sonobi.com
@@ -1799,6 +1828,7 @@ stun.voipbuster.com
 stun.voipstunt.com
 stun3.l.google.com
 stun4.l.google.com
+subconverters.com
 subokk.com
 subscriptionsfirstparty-pa.googleapis.com
 substrate.office.com
@@ -1966,6 +1996,7 @@ vcmdiawe.com
 vdo.ai
 velobank.com
 veloceed.com
+veloxupai.com
 venice.ai
 verb.tw
 vercel-dns-016.com
@@ -1982,6 +2013,7 @@ video.twimg.com
 video.twimg.com.cdn.cloudflare.net
 videos.aifukuri.com
 videoxx.com
+vijr57.xyz
 vikacg.com
 vimeo.com
 virustotal.com
@@ -2016,6 +2048,7 @@ wcdnga.com
 web-vod-xdrive.mypikpak.com
 web.app
 web3modal.org
+webcontentassessor.com
 webvisor.org
 wenxuecity.com
 wesinx.com

@@ -30,7 +30,6 @@
 262uxnli.sched.d2.tdnsdp1.cn
 3.cn
 301yjo64.sched.sma-dk.tdnsstic1.cn
-33e3d3.store
 360.cn
 360qhcdn.com
 37.com
@@ -184,6 +183,7 @@ bili.coldv6.c.cdnhwc2.com
 biliapi.com
 bilicdn1.com
 bilivideo.com
+bitauto.com
 biyingniao.com
 bj-tencentclb.com
 bjfsuejnvpeyhgxblmnfspcyaa7faprp.yundunwaf1.com
@@ -286,6 +286,7 @@ cloudflare-cn.com
 cloudjscdn.cn
 cloudlvs.com
 cm-10-174.getui.com
+cmbc.com.cn
 cmbchina.cn
 cmbchina.com
 cmcczjcdnv.ha1ipv6.d.cdn.10086.cn
@@ -410,6 +411,7 @@ dun222.com
 dvfp.ftss.ccb.com
 dwtracking.jk.cn
 dxlvs.meituan.com
+eastmoney.com
 easytomessage.com
 ebanking1.ccb.com.cn
 ebanking2.ccb.com.cn
@@ -874,6 +876,7 @@ nppbase3.cup.com.cn.wscvip.cn
 nppswitch.cup.com.cn.wscvip.cn
 nr-op.elemecdn.com.m.alikunlun.com
 ntp.org
+ntp.org.cn
 ntp.ynuf.aliapp.org
 nts.prod.xtracloud.cn
 o.alicdn.com.w.cdngslb.com
@@ -1349,6 +1352,7 @@ yst.com.cn
 yunbusiness.ccb.com
 yunduns.com
 yundunwaf.com
+yundunwaf1.com
 yundunwaf2.com
 yundunwaf3.com
 yundunwaf4.com
