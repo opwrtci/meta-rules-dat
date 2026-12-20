@@ -745,6 +745,8 @@ featureassets.org
 februaent.com
 fedoraproject.org
 feebee.tw
+feiyu.com
+feiyuapi.com
 femb77.xyz
 ffbbbdc6d3c353211fe2ba39c9f744cd.com
 fh-wgt.com
@@ -1634,6 +1636,7 @@ savefrom.net
 saveyt.net
 sb.l.google.com
 sbdl.cc
+sbre.online
 sc-gw.com
 sc-static.net
 sc7.com

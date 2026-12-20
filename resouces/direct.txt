@@ -532,6 +532,7 @@ heic.alicdn.com.w.cdngslb.com
 heytap.com
 heytapcs.com
 heytapmobi.com
+hgame.com
 hhwenjian.com
 hit.icbc.com.cn
 hivy4r7j.dayugslb.com
@@ -598,6 +599,7 @@ inf-weba-v6.hl.vip.meituan.com
 initaa.com
 initaf.com
 initaq.com
+initbb.com
 initff.com
 initmm.com
 initnn.com
@@ -1050,6 +1052,7 @@ sandai.net
 sau-server-cn.allawntech.com
 sbdns.top
 scc.bytedance.com.queniuyk.com
+scgame.com.cn
 sd.cname3.getui.com
 sdbao.com
 sdkconfig.igtm.tlivesdk.com
