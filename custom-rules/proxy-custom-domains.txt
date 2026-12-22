@@ -283,6 +283,7 @@ analytics.twitter.com
 andbeyond.media
 android-safebrowsing.google.com
 android.apis.google.com
+android.com
 android.googleapis.com
 androidpay-users-pa.googleapis.com
 androidplatformbackuprestore-pa.googleapis.com
@@ -372,6 +373,7 @@ bb.lijit.com
 bcdnx.com
 bcp.crwdcntrl.net
 becdn.net
+bedrockplatform.bid
 beiruo.xyz
 betweendigital.com
 bfmio.com
@@ -381,6 +383,7 @@ bh.contextweb.com
 bibo.api.swiftkey.com
 bid.missena.io
 bidfuse.com
+bidgx.com
 bidmyadz.com
 bidr.io
 bidswitch.net
@@ -649,6 +652,7 @@ dl.pikpak.site
 dmbus.cc
 dmm.co.jp
 dmm.com
+dmxleo.com
 dns-finder.com
 dns.google
 dns.google.com
@@ -1192,6 +1196,7 @@ missav.ws
 missena.io
 mit101.ru
 mixpanel.com
+ml314.com
 mmcdn.com
 mmsbackup.pa.googleapis.com
 mnaspm.com
@@ -1462,6 +1467,7 @@ quasieconomist.org
 qyjiaohuan.com
 r.pureapk.com
 racx14.xyz
+rakuten.com
 rallytrck.website
 rangebarg.ir
 rapidssl.com
@@ -1689,6 +1695,7 @@ shyajio.com
 sightengine.com
 signaler-pa.googleapis.com
 silv25.xyz
+simpli.fi
 singlelogin.re
 sinica.edu.tw
 sintral.me
@@ -1881,6 +1888,7 @@ taosedao.lol
 tapad.com
 tapi.pureapk.com
 tapioni.com
+tapjoytech.com
 tareno.co
 tarqivo.com
 tashan.ru
@@ -1895,6 +1903,7 @@ temp-mail.org
 tenor.com
 tesorf.com
 thai-books.sk
+the-ozone-project.com
 theagenticx.ai
 thecas.xyz
 thedd.online
@@ -2131,6 +2140,7 @@ xhlive.net
 xhlive.org
 xhlive.stream
 xhname.com
+xiangnningm.pages.dev
 xifanacg.com
 xingye.me
 xkk1.github.io
