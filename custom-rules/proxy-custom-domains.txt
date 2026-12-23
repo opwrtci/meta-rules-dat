@@ -112,6 +112,7 @@
 20090910.xyz
 22112211.xyz
 226272.xyz
+230558.xyz
 2381280.xyz
 266528.xyz
 2lib.me
@@ -151,6 +152,7 @@
 880nnn.com
 88api.ai
 8964520.xyz
+8sharfiql.com
 909190.xyz
 9142346511.xyz
 91app.io
@@ -309,6 +311,7 @@ api.rlcdn.com
 api.sorsa.io
 api.twitter.com
 api.x.com
+apkcnsk.com
 app-measurement.com
 app.adjust.com
 appier.net
@@ -343,8 +346,10 @@ auth.split.io
 avads.net
 avc7o4r7z5.com
 avday.app
+avjb.com
 avscan.cc
 avsov.com
+avstatic.com
 awsglobalaccelerator.com
 awswaf.com
 ax-0001.ax-msedge.net
@@ -401,6 +406,7 @@ blazingcdn.net
 blogcms.jp
 bluecava.com
 bluetracktor.com
+bluetrafficstream.com
 blyat.su
 bmddm.com
 bmwfc7p6wwhso.com
@@ -458,6 +464,7 @@ cdn77.org
 cdninstagram.com
 cdnpf.com
 cdntrex.com
+cdntugadeikn8564adgs.com
 cds.taboola.com
 ce.adv.lijit.com
 centralus.cloudapp.azure.com
@@ -699,6 +706,7 @@ eastwestbank.com
 easyai.icu
 eb2.3lift.com
 ec424.com
+ec766.com
 eclick.vn
 edge-cloudmessaging-access-point-aks-prod-eus.eastus.cloudapp.azure.com
 edge-metaclaw-http.c10r.facebook.com
@@ -802,6 +810,7 @@ fusion-platform.com
 fuzb14.xyz
 g5bfzbwd3njtczq33eig.com
 galgame.dev
+gamesfactory.org
 gameswhitelisted.googleapis.com
 gamoshi.io
 gamsgo.com
@@ -872,6 +881,7 @@ googleusercontent.com
 googlevideo.com
 gopee.monster
 gpm-ssp.ru
+gqvsg.com
 gr5k.com
 graph.facebook.com
 gravatar.com
@@ -973,6 +983,7 @@ iimg.awvvvvw.live
 im-apps.net
 img.awvvvvw.live
 img.youtube.com
+imgclh.com
 impact-ad.jp
 improperscrubbedvendor.com
 in-ftd-172.us5.vip.prod.criteo.com
@@ -1005,6 +1016,7 @@ ipapi.is
 ipify.org
 ipinfo.io
 iponweb.net
+ipornbase.com
 iprom.net
 iqm.com
 iqzonertb.live
@@ -1045,6 +1057,7 @@ jsmsat.com
 jugq71.xyz
 juneworewyjyna.com
 justservingfiles.net
+jvid.com
 kali.download
 kali.org
 kaltura.com
@@ -1306,6 +1319,7 @@ nyu101.ru
 o30969.ingest.us.sentry.io
 o4504926511693824.ingest.us.sentry.io
 o76327.ingest.sentry.io
+o80m3b.com
 oa.openxcdn.net
 oaistatic.com
 odc.officeapps.live.com
@@ -1390,6 +1404,7 @@ picdn.vip
 picjs.xyz
 pine-harbor.shop
 pinklion.io
+pinkyplayground.org
 pinterest.com
 pippio.com
 pixel-sync.trafficmanager.net
@@ -1466,6 +1481,7 @@ quansk.top
 quasieconomist.org
 qyjiaohuan.com
 r.pureapk.com
+r11cc.com
 racx14.xyz
 rakuten.com
 rallytrck.website
@@ -1492,6 +1508,7 @@ restrictedapps-pa.googleapis.com
 retarget2core.com
 revenuecat.com
 rezync.com
+rfghjm.org
 richaudience.com
 rip911.ru
 rivd54.xyz
@@ -1827,6 +1844,7 @@ stripchats.site
 stripchats.social
 stripchats.webcam
 stripchats.website
+stripchatshow.global
 stripe.com
 stripe.network
 stripst.com
@@ -1934,6 +1952,7 @@ track-eu.adformnet.akadns.net
 trackwilltrk.com
 tradesmax.com
 tradeup.com
+traffichunt.com
 trafficjunky.com
 trafficjunky.net
 translate.googleapis.com
@@ -2192,6 +2211,7 @@ yt3.ggpht.com
 ytdown.to
 ytimg.com
 ytimg.l.google.com
+ytrew.org
 ytultra.com
 yuansferstoragetest.azureedge.net
 yumao.puata.info

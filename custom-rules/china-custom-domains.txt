@@ -52,8 +52,10 @@
 6xgc5hin.sched.sma-dk.tdnsstic1.cn
 79075e40d41b3c97-cl2.qcloudwzgj.com
 7x24s.com
+818ps.com
 85b0508aa9aa9f73091eb535a185b228bde758f602d82b03.dlied1.cdntips.net
 8a36f330-9.ct.rauqa.cn
+8rn4u.com
 8s4.cn
 91biu.work
 95516.com
@@ -737,6 +739,7 @@ l7-online-creative-onbis-v6.s.dsa.cdnbuild.net
 l7-online-self-domestic.s.dsa.cdnbuild.net
 l7-online-self-max-v6.s.dsa.cdnbuild.net
 lahuashanbx.com
+lansors.com
 laohu8.com
 ldhy.click
 lefone.cn
@@ -1339,6 +1342,7 @@ xiaomi-v46.b.v05.volcgtm.com
 xiaomi.net
 ximalaya.com
 xlzyd.com
+xmgxxq.com
 xtracloud.cn
 xtratime.xtrageo.xtracloud.cn
 xuanim.com
