@@ -1,5 +1,6 @@
 007ka.cn
 06a75fda3ee9a0baa595dee317f9a045e7ab44c42a7ba8a1.dlied1.cdntips.net
+0784.cn
 07bv10rc.sched.sma-dk.tdnsstic1.cn
 0kkkkkt.com
 0xu.cn
@@ -248,6 +249,7 @@ cdnhwc1.com
 cdnhwc2.cn
 cdnhwc2.com
 cdnhwcaip122.cn
+cdnhwcaoc115.cn
 cdnhwcbqs106.com
 cdnhwcbzj102.com
 cdnhwchcg02.com
@@ -268,11 +270,13 @@ cebbank.com
 ceyer3ugzr5binfmsjrqq9agzbatomwl.yundunwaf1.com
 chinatax.gov.cn
 chuxing-web-v6.hl.vip.meituan.com
+cib.com.cn
 cip.cc
 citicbank.cn
 citicbank.com
 cjjd14.com
 cjjd19.com
+cjycdn.cn
 ckipmbiz.sched.sma-dk.tdnsstic1.cn
 cl-data.ads.heytapmobi.com
 cl2009.com
@@ -541,6 +545,7 @@ hivy4r7j.dayugslb.com
 hl95001.com
 hls10000.com
 hnlb.115.com
+hnlyplay.cn
 hnyunlb.115.com
 hnyytech.com
 hon.alibaba-inc.com
@@ -822,6 +827,7 @@ mingfucdn.com
 mingfuyun.com
 miot-spec.org
 miui.com
+miwifi.com
 mmbiz.qpic.cn.sched.legopic1-dk.tdnsv6.com
 mmgame.qpic.cn.sched.legopic1-dk.tdnsv6.com
 mmstat.com
@@ -993,6 +999,7 @@ qianxun.com
 qihucdn.cn
 qinglanbaseanycast.com
 qinglanbaseunicast.com
+qingtianwl.cn
 qiyukf.com
 qlogo.cn
 qmhd87.com
@@ -1130,6 +1137,7 @@ tanx.com
 taobao.net
 taofen8.com
 taou.com
+tapdoki.com
 tb.ele.me.w.alikunlun.com
 tbcache.com
 tbexpand.alicdn.com.danuoyi.tbcache.com
@@ -1234,6 +1242,7 @@ vcltrade.com
 vedcdnlb.com
 vegslb.com
 veilx-edge.com
+vgunxpkt.com
 vhall.com
 vhallyun.com
 video3-2.pddpic.com.ctadns.cn
