@@ -110,6 +110,7 @@
 2-lib.org
 20020810.xyz
 20090910.xyz
+2020818.xyz
 22112211.xyz
 226272.xyz
 230558.xyz
@@ -191,6 +192,7 @@ ad-m.asia
 ad-stir.com
 ad.gt
 ad.turn.com
+adapty.io
 ade.googlesyndication.com
 adentifi.com
 adform.net
@@ -237,6 +239,7 @@ aelionvel.com
 affec.tv
 africa.com
 agedm.io
+agent200.com
 ags.trafficmanager.net
 ahacdn.me
 ahvcdn.com
@@ -260,6 +263,7 @@ akianime.cc
 akstat.io
 alaphoid.com
 alcmpn.com
+algolia.net
 aliyuncsslbintl.com
 almalinux.org
 alt1-mtalk.google.com
@@ -340,6 +344,7 @@ atlascloud.ai
 atm.office.mira.tm.svc.cloud.microsoft
 atm.outlook.mira.tm.svc.cloud.microsoft
 atwmcd.com
+audiomack.com
 australiaeast.cloudapp.azure.com
 australiasoutheast.cloudapp.azure.com
 auth.split.io
@@ -424,6 +429,7 @@ brand-display.com
 braze.eu
 breez.technology
 broadriverhospital.com
+browser-intake-datadoghq.com
 browser-intake-us5-datadoghq.com
 btloader.com
 bttrack.com
@@ -443,6 +449,7 @@ camxh.com
 canadacentral.cloudapp.azure.com
 canonical.com
 casalemedia.com
+catcat.work
 catz41.xyz
 cc.cd
 ccwu.cc
@@ -483,6 +490,7 @@ checkin.gstatic.com
 chidc2.outbrain.org
 chinaliftoff-creatives.io
 chishui.ru
+choreolabs.com
 chromesyncentities-pa.googleapis.com
 chromesyncpasswords-pa.googleapis.com
 chromesyncpreview.pa.googleapis.com
@@ -778,6 +786,7 @@ flashnet.xyz
 flipp.com
 flowcontrol.dcdn.mypikpak.com
 floxis.tech
+followlyrics.com
 fonts.googleapis.com
 fonts.gstatic.com
 footprints-pa.googleapis.com
@@ -836,6 +845,7 @@ getadmiral.com
 getloli.com
 gh-proxy.com
 ghfast.top
+ghyinyue.com
 girigirilove.com
 girigirilove.net
 girls.chat
@@ -1149,6 +1159,7 @@ logly.co.jp
 lonelycatgames.com
 lonelyhalloween.ru
 loopme.me
+lrcgc.com
 luckylillia.com
 lumendatabase.org
 lyin.xyz
@@ -1162,6 +1173,7 @@ manhuagui.com
 manyvids.com
 maoyanimg.top
 maoyanplay.top
+maozi-dns.com
 mapbox.com
 marketingplatform.google.com
 marketiq.com
@@ -1203,6 +1215,7 @@ mhoak6gs23qz3.com
 microsoftedgeinsider.com
 midjourney.com
 minisipserver.com
+mintcdn.com
 mintegral.com
 mintegral.net
 minutemedia-prebid.com
@@ -1468,7 +1481,6 @@ pubmnet.com
 pufted.com
 pujj49.xyz
 pureapk.com
-pureniox.com
 push-sdk.com
 push.clients6.google.com
 px.ads.linkedin.com
@@ -2357,3 +2369,4 @@ zoom.us
 zprfirg54slbzund56h5c.com
 zsky.ai
 zyxelsa.github.io
+zz123.com

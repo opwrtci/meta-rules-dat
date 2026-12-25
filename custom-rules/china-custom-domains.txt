@@ -165,6 +165,7 @@ aweme.snssdk.com.queniukw.com
 b2clouds.com
 babel-statistics-android.dreport.meituan.net.eo.dnse1.com
 babigame.cn
+baiduads.com
 bailingual-assets.alipay.com.queniuak.com
 bailingual.marmot-cloud.com.w.cdngslb.com
 baishangeek.cn
@@ -722,6 +723,7 @@ ksyuncs.com
 ksyunv5.com
 kuaishou.com
 kuaishouzt.com
+kugou.com
 kuiniuca.com
 kunlunaq.com
 kunlunar.com
@@ -976,6 +978,7 @@ pull-tsl-e95.douyincdn.com.ctecdn.cn
 pull-x3-t5.douyincdn.com.ctecdn.cn
 pulse.jpush.cn
 pureniox.cn
+pureniox.com
 push-ads-cn.heytapmobi.com
 push-gw.pingan.com.cn
 push.jsbchina.cn
