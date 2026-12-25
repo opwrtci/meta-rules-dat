@@ -660,6 +660,7 @@ ipv4-ipv6-phase4.cat.sh.vip.dianping.com
 ipv4-ipv6-phase4.inf-wan.sh.vip.meituan.com
 ipv4-ipv6-phase4.sock.vip.meituan.com
 ipv4-ipv6-phase4.web.vip.meituan.com
+iqiyi.com
 irs03.com
 is.snssdk.com.queniukw.com
 isps-api.pingan.com.cn

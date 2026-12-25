@@ -572,6 +572,7 @@ crypto.com
 cs.media.net
 csi.gstatic.com
 ctnsnet.com
+culture.tw
 cunzhangblog.com
 custom-cf.video.twimg.com.cdn.cloudflare.net
 cv-track.com
@@ -891,6 +892,7 @@ googletagservices.com
 googleusercontent.com
 googlevideo.com
 gopee.monster
+gov.tw
 gpm-ssp.ru
 gqvsg.com
 gr5k.com
@@ -2188,6 +2190,7 @@ xn--ngstr-lra8j.com
 xpaywalletcdn-prod.azureedge.net
 xsijishe.com
 xtracloud.net
+xuges.com
 xujanus.github.io
 xvideos-cdn.com
 xvideos.com
