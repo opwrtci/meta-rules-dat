@@ -101,6 +101,7 @@ aliyunddos1018.com
 aliyunddos1021.com
 aliyunddos1022.com
 aliyunga0017.com
+aliyunga0018.com
 aliyunga0019.com
 aliyunwaf1.com
 aliyunwaf4.com
@@ -474,6 +475,7 @@ futunn.com
 futustatic.com
 g.cn.miaozhen.com
 g1nhoqxcyibgn6rmtecnvktbavzpb5vv.yundunwaf4.com
+gaitubao.com
 galsanggame.com
 game9012.com
 gateway.fengjinketang.com
@@ -1109,6 +1111,7 @@ smsp.mbs.boc.cn
 smtcdns.com
 snssdk.com
 so.com
+sodatool.com
 sogou.com
 sohu.com
 solseed.cn
@@ -1360,6 +1363,7 @@ xmgxxq.com
 xtracloud.cn
 xtratime.xtrageo.xtracloud.cn
 xuanim.com
+xuecan.net
 xueqiu.com
 xxbg.snssdk.com.queniurc.com
 yangkeduo.com
