@@ -373,6 +373,7 @@ b2c.com
 bad.news
 badnews.me
 bahamut.com.tw
+baidu-itm.com
 baimaodm.com
 balabat.com
 bance.jp
@@ -1772,6 +1773,7 @@ spacedownloader.io
 spadsync.com
 spanish-books.sk
 sparteo.com
+specialcdnstatus.com
 speechs3proto2-pa.googleapis.com
 spindl.link
 spindl.xyz
