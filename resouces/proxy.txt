@@ -264,6 +264,7 @@ akstat.io
 alaphoid.com
 alcmpn.com
 algolia.net
+alisports.com
 aliyuncsslbintl.com
 almalinux.org
 alt1-mtalk.google.com
@@ -482,6 +483,7 @@ cexd14.xyz
 cfapi.workers.dev
 cfline001.com
 cfline003.xyz
+cfogc.com
 ch8.xyz
 chainstack.com
 chatgpt.com
@@ -1166,6 +1168,7 @@ loopme.me
 lrcgc.com
 luckylillia.com
 lumendatabase.org
+lvguodj.com
 lyin.xyz
 lyxazy.top
 lzzsfswfs.cc

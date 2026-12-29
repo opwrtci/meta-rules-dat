@@ -303,6 +303,7 @@ cmbchina.com
 cmcczjcdnv.ha1ipv6.d.cdn.10086.cn
 cmcczjcdnwebipv4.d.cdn.10086.cn
 cmecloud.cn
+cmicapm.com
 cmpassport.com
 cn-api.anythinktech.com
 cn-msedge.net
