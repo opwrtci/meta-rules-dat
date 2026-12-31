@@ -32,6 +32,7 @@
 262uxnli.sched.d2.tdnsdp1.cn
 3.cn
 301yjo64.sched.sma-dk.tdnsstic1.cn
+3322.net
 360.cn
 360qhcdn.com
 37.com
@@ -227,6 +228,7 @@ bytereplay.zijieapi.com.230b2a2545cfa773.queniuck.com
 c.musicapp.migu.cn
 c.sayhi.360.cn
 c4cbbbd049c9dcd5b713950e65430f3d.rdt.tfogc.com
+caiwennews.com
 caixin.com
 ccb.cn
 ccb.com
@@ -264,6 +266,7 @@ cdnhwcoph123.com
 cdnhwcqvk105.cn
 cdnhwctnm107.com
 cdnhwcuwd107.cn
+cdnhwczmn114.com
 cdnhwczxh101.com
 cdnimg.115.com.m.alikunlun.com
 cdnimg.3g.qq.com.sched.legopic2-dk.tdnsv6.com
@@ -546,6 +549,7 @@ heic.alicdn.com.w.cdngslb.com
 heytap.com
 heytapcs.com
 heytapmobi.com
+hfbank.com.cn
 hgame.com
 hhwenjian.com
 hit.icbc.com.cn
@@ -1082,6 +1086,7 @@ seeds-sina.xycdn.com.gslb.kuiniuca.com
 servicewechat.com
 servicewechat.sched.vodtylego-dk.tdnsvod1.cn
 sfacg.com
+sfzydq.com
 sgcc.com.cn
 sh-cold-dualstack.cos.ap-shanghai.myqcloud.com
 sh-tencentclb.cloud

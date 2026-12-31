@@ -196,6 +196,7 @@ adapty.io
 ade.googlesyndication.com
 adentifi.com
 adform.net
+adgrx.com
 adhigh.net
 adipolo.live
 adition.com
@@ -411,6 +412,7 @@ bing123.com
 bit.ly
 blazingcdn.com
 blazingcdn.net
+blog.google
 blogcms.jp
 bluecava.com
 bluetracktor.com
@@ -434,6 +436,7 @@ broadriverhospital.com
 browser-intake-datadoghq.com
 browser-intake-us5-datadoghq.com
 btloader.com
+btshidai.com
 bttrack.com
 bugsnag.com
 bumbrellapsible.com
@@ -570,6 +573,7 @@ crashlyticsreports-pa.googleapis.com
 creativecdn.com
 credipedia.org
 criteo.com
+crsspxl.com
 crunchyroll.com
 crypto.com
 cs.media.net
@@ -847,6 +851,7 @@ german-books.sk
 germanywestcentral.cloudapp.azure.com
 getadmiral.com
 getloli.com
+getrave.com
 gh-proxy.com
 ghfast.top
 ghyinyue.com
@@ -1251,6 +1256,7 @@ moralis.io
 moshimo.com
 mosspf.com
 mossru.com
+mountain.com
 mozgcp.net
 mozilla.cloudflare-dns.com
 mozilla.com
@@ -1305,6 +1311,7 @@ net64.club
 netflix.com
 neverless.com
 newmitbbs.com
+newreleases.io
 nextmillmedia.com
 nexusmods.com
 nexx360.io
@@ -1436,6 +1443,7 @@ pixel.rubiconproject.net.akadns.net
 pixelfnt-us.dsp-api.moloco.com
 pixfuture.com
 pixpix.com
+pjiptn.com
 pkuedu.online
 plaid.com
 plausible.io
@@ -1498,6 +1506,7 @@ qiushi1024.com
 qpougym6skmh4oynnpgm4kw6.com
 qss-lb.com
 quacio.us
+qualia.id
 quansk.top
 quasieconomist.org
 qyjiaohuan.com
@@ -1702,6 +1711,7 @@ sdk.split.io
 searchnotifications-pa.googleapis.com
 sec.gov
 secureauth.com
+securedvisit.com
 securepubads.g.doubleclick.net
 securityannex.net
 securitydomain-pa.googleapis.com
@@ -1771,6 +1781,7 @@ sourceforge.net
 south-plus.net
 southcentralus.cloudapp.azure.com
 southeastasia.cloudapp.azure.com
+southseattle.edu
 sov101.ru
 sp-gn.com
 spacedownloader.io
@@ -1979,6 +1990,7 @@ traffichunt.com
 trafficjunky.com
 trafficjunky.net
 translate.googleapis.com
+traversedlp.com
 trendshift.io
 tribalfusion.com
 trustarc.com
@@ -2379,6 +2391,7 @@ zliy.ru
 zoiper.com
 zoom.us
 zprfirg54slbzund56h5c.com
+zprk.io
 zsky.ai
 zyxelsa.github.io
 zz123.com
